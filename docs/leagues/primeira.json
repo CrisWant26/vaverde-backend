@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T21:19:20+00:00",
+ "generated_at": "2026-11-28T20:02:34+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Primeira Liga",
  "training_matches": 3999,
@@ -7,48 +7,6 @@
  "model_brier": 0.1919,
  "model_brier_baseline": 0.2434,
  "matches": [
-  {
-   "date": "2026-11-27",
-   "home": "Maritimo",
-   "away": "Nacional",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.439,
-   "p_draw": 0.292,
-   "p_away": 0.27,
-   "p_over25": 0.451,
-   "p_btts": 0.496,
-   "xg_home": 1.42,
-   "xg_away": 1.06,
-   "likely_score": "1-1",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 3.3,
-     "corners_against": 4.4,
-     "shots_on_target_for": 3.4,
-     "shots_on_target_against": 5.9,
-     "yellow_cards_for": 2.0,
-     "yellow_cards_against": 2.5
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 4.3,
-     "corners_against": 5.3,
-     "shots_on_target_for": 3.2,
-     "shots_on_target_against": 5.6,
-     "yellow_cards_for": 1.4,
-     "yellow_cards_against": 2.5
-    },
-    "liga": {
-     "partidos": 621,
-     "corners_total": 9.3,
-     "shots_on_target_total": 8.2,
-     "yellow_cards_total": 4.9
-    }
-   }
-  },
   {
    "date": "2026-11-28",
    "home": "Guimaraes",
