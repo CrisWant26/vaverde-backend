@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T20:02:09+00:00",
+ "generated_at": "2026-11-29T20:31:47+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Brasileirao",
  "training_matches": 5681,
@@ -7,21 +7,6 @@
  "model_brier": 0.2369,
  "model_brier_baseline": 0.2499,
  "matches": [
-  {
-   "date": "2026-11-28",
-   "home": "Botafogo RJ",
-   "away": "Bahia",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.473,
-   "p_draw": 0.278,
-   "p_away": 0.249,
-   "p_over25": 0.421,
-   "p_btts": 0.47,
-   "xg_home": 1.37,
-   "xg_away": 1.0,
-   "likely_score": "1-0"
-  },
   {
    "date": "2026-11-29",
    "home": "Internacional",
