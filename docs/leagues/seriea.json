@@ -1,188 +1,20 @@
 {
- "generated_at": "2026-11-29T20:34:00+00:00",
+ "generated_at": "2026-12-01T02:05:43+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Serie A",
- "training_matches": 5060,
- "last_result_date": "2026-11-23",
- "model_brier": 0.2087,
- "model_brier_baseline": 0.2394,
+ "training_matches": 5068,
+ "last_result_date": "2026-11-29",
+ "model_brier": 0.2093,
+ "model_brier_baseline": 0.2398,
  "matches": [
-  {
-   "date": "2026-11-29",
-   "home": "Como",
-   "away": "Juventus",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.413,
-   "p_draw": 0.313,
-   "p_away": 0.274,
-   "p_over25": 0.386,
-   "p_btts": 0.449,
-   "xg_home": 1.22,
-   "xg_away": 1.01,
-   "likely_score": "1-1",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 5.9,
-     "corners_against": 4.6,
-     "shots_on_target_for": 5.8,
-     "shots_on_target_against": 3.2,
-     "yellow_cards_for": 1.2,
-     "yellow_cards_against": 1.6
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 7.7,
-     "corners_against": 3.9,
-     "shots_on_target_for": 5.4,
-     "shots_on_target_against": 2.8,
-     "yellow_cards_for": 1.2,
-     "yellow_cards_against": 1.6
-    },
-    "liga": {
-     "partidos": 761,
-     "corners_total": 9.1,
-     "shots_on_target_total": 8.3,
-     "yellow_cards_total": 3.6
-    }
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "home": "Roma",
-   "away": "Monza",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.763,
-   "p_draw": 0.162,
-   "p_away": 0.075,
-   "p_over25": 0.615,
-   "p_btts": 0.437,
-   "xg_home": 2.53,
-   "xg_away": 0.64,
-   "likely_score": "2-0",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 7.5,
-     "corners_against": 3.4,
-     "shots_on_target_for": 6.5,
-     "shots_on_target_against": 4.6,
-     "yellow_cards_for": 1.9,
-     "yellow_cards_against": 1.5
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 4.2,
-     "corners_against": 4.8,
-     "shots_on_target_for": 5.8,
-     "shots_on_target_against": 6.0,
-     "yellow_cards_for": 1.8,
-     "yellow_cards_against": 1.8
-    },
-    "liga": {
-     "partidos": 761,
-     "corners_total": 9.1,
-     "shots_on_target_total": 8.3,
-     "yellow_cards_total": 3.6
-    }
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "home": "Sassuolo",
-   "away": "Napoli",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.189,
-   "p_draw": 0.235,
-   "p_away": 0.576,
-   "p_over25": 0.604,
-   "p_btts": 0.573,
-   "xg_home": 1.07,
-   "xg_away": 2.05,
-   "likely_score": "1-2",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 3.9,
-     "corners_against": 6.2,
-     "shots_on_target_for": 4.1,
-     "shots_on_target_against": 6.9,
-     "yellow_cards_for": 1.4,
-     "yellow_cards_against": 2.2
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 6.0,
-     "corners_against": 5.5,
-     "shots_on_target_for": 6.6,
-     "shots_on_target_against": 4.0,
-     "yellow_cards_for": 1.3,
-     "yellow_cards_against": 1.9
-    },
-    "liga": {
-     "partidos": 761,
-     "corners_total": 9.1,
-     "shots_on_target_total": 8.3,
-     "yellow_cards_total": 3.6
-    }
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "home": "Udinese",
-   "away": "Fiorentina",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.334,
-   "p_draw": 0.299,
-   "p_away": 0.367,
-   "p_over25": 0.477,
-   "p_btts": 0.525,
-   "xg_home": 1.23,
-   "xg_away": 1.36,
-   "likely_score": "1-1",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 5.2,
-     "corners_against": 4.9,
-     "shots_on_target_for": 4.4,
-     "shots_on_target_against": 6.1,
-     "yellow_cards_for": 1.7,
-     "yellow_cards_against": 0.8
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 5.0,
-     "corners_against": 4.8,
-     "shots_on_target_for": 5.6,
-     "shots_on_target_against": 5.3,
-     "yellow_cards_for": 2.0,
-     "yellow_cards_against": 1.7
-    },
-    "liga": {
-     "partidos": 761,
-     "corners_total": 9.1,
-     "shots_on_target_total": 8.3,
-     "yellow_cards_total": 3.6
-    }
-   }
-  },
   {
    "date": "2026-11-30",
    "home": "Cagliari",
    "away": "Milan",
    "city": "",
    "neutral": false,
-   "p_home": 0.223,
-   "p_draw": 0.266,
+   "p_home": 0.22,
+   "p_draw": 0.269,
    "p_away": 0.511,
    "p_over25": 0.502,
    "p_btts": 0.511,
@@ -210,9 +42,9 @@
      "yellow_cards_against": 1.7
     },
     "liga": {
-     "partidos": 761,
-     "corners_total": 9.1,
-     "shots_on_target_total": 8.3,
+     "partidos": 759,
+     "corners_total": 9.2,
+     "shots_on_target_total": 8.4,
      "yellow_cards_total": 3.6
     }
    }
@@ -223,13 +55,13 @@
    "away": "Atalanta",
    "city": "",
    "neutral": false,
-   "p_home": 0.217,
-   "p_draw": 0.265,
-   "p_away": 0.517,
+   "p_home": 0.215,
+   "p_draw": 0.269,
+   "p_away": 0.516,
    "p_over25": 0.486,
    "p_btts": 0.494,
    "xg_home": 0.93,
-   "xg_away": 1.69,
+   "xg_away": 1.68,
    "likely_score": "0-1",
    "trends": {
     "n_partidos": 10,
@@ -252,9 +84,9 @@
      "yellow_cards_against": 1.7
     },
     "liga": {
-     "partidos": 761,
-     "corners_total": 9.1,
-     "shots_on_target_total": 8.3,
+     "partidos": 759,
+     "corners_total": 9.2,
+     "shots_on_target_total": 8.4,
      "yellow_cards_total": 3.6
     }
    }
@@ -263,6 +95,158 @@
  "champion_probs": null,
  "history": {
   "matches": [
+   {
+    "date": "2026-11-29",
+    "home": "Como",
+    "away": "Juventus",
+    "p_home": 0.413,
+    "p_draw": 0.313,
+    "p_away": 0.274,
+    "likely_score": "1-1",
+    "xg_home": 1.22,
+    "xg_away": 1.01,
+    "real_home": 3,
+    "real_away": 0,
+    "outcome": "home",
+    "fav_hit": false,
+    "tier": "pleno",
+    "p_fav": 0.413,
+    "p_outcome": 0.413,
+    "score_outcome": "draw"
+   },
+   {
+    "date": "2026-11-29",
+    "home": "Roma",
+    "away": "Monza",
+    "p_home": 0.763,
+    "p_draw": 0.162,
+    "p_away": 0.075,
+    "likely_score": "2-0",
+    "xg_home": 2.53,
+    "xg_away": 0.64,
+    "real_home": 4,
+    "real_away": 0,
+    "outcome": "home",
+    "fav_hit": true,
+    "tier": "pleno",
+    "p_fav": 0.763,
+    "p_outcome": 0.763,
+    "score_outcome": "home"
+   },
+   {
+    "date": "2026-11-29",
+    "home": "Sassuolo",
+    "away": "Napoli",
+    "p_home": 0.189,
+    "p_draw": 0.235,
+    "p_away": 0.576,
+    "likely_score": "1-2",
+    "xg_home": 1.07,
+    "xg_away": 2.05,
+    "real_home": 0,
+    "real_away": 0,
+    "outcome": "draw",
+    "fav_hit": false,
+    "tier": "fallo",
+    "p_fav": 0.576,
+    "p_outcome": 0.235,
+    "score_outcome": "away"
+   },
+   {
+    "date": "2026-11-29",
+    "home": "Udinese",
+    "away": "Fiorentina",
+    "p_home": 0.334,
+    "p_draw": 0.299,
+    "p_away": 0.367,
+    "likely_score": "1-1",
+    "xg_home": 1.23,
+    "xg_away": 1.36,
+    "real_home": 1,
+    "real_away": 0,
+    "outcome": "home",
+    "fav_hit": false,
+    "tier": "parcial",
+    "p_fav": 0.367,
+    "p_outcome": 0.334,
+    "score_outcome": "draw"
+   },
+   {
+    "date": "2026-11-28",
+    "home": "Inter",
+    "away": "Genoa",
+    "p_home": 0.707,
+    "p_draw": 0.195,
+    "p_away": 0.098,
+    "likely_score": "2-0",
+    "xg_home": 2.25,
+    "xg_away": 0.69,
+    "real_home": 4,
+    "real_away": 0,
+    "outcome": "home",
+    "fav_hit": true,
+    "tier": "pleno",
+    "p_fav": 0.707,
+    "p_outcome": 0.707,
+    "score_outcome": "home"
+   },
+   {
+    "date": "2026-11-28",
+    "home": "Torino",
+    "away": "Lazio",
+    "p_home": 0.27,
+    "p_draw": 0.28,
+    "p_away": 0.45,
+    "likely_score": "1-1",
+    "xg_home": 1.16,
+    "xg_away": 1.62,
+    "real_home": 1,
+    "real_away": 2,
+    "outcome": "away",
+    "fav_hit": false,
+    "tier": "pleno",
+    "p_fav": 0.45,
+    "p_outcome": 0.45,
+    "score_outcome": "draw"
+   },
+   {
+    "date": "2026-11-28",
+    "home": "Frosinone",
+    "away": "Parma",
+    "p_home": 0.406,
+    "p_draw": 0.293,
+    "p_away": 0.301,
+    "likely_score": "1-1",
+    "xg_home": 1.49,
+    "xg_away": 1.27,
+    "real_home": 3,
+    "real_away": 0,
+    "outcome": "home",
+    "fav_hit": false,
+    "tier": "pleno",
+    "p_fav": 0.406,
+    "p_outcome": 0.406,
+    "score_outcome": "draw"
+   },
+   {
+    "date": "2026-11-27",
+    "home": "Venezia",
+    "away": "Bologna",
+    "p_home": 0.244,
+    "p_draw": 0.289,
+    "p_away": 0.466,
+    "likely_score": "0-1",
+    "xg_home": 0.87,
+    "xg_away": 1.45,
+    "real_home": 0,
+    "real_away": 0,
+    "outcome": "draw",
+    "fav_hit": false,
+    "tier": "fallo",
+    "p_fav": 0.466,
+    "p_outcome": 0.289,
+    "score_outcome": "away"
+   },
    {
     "date": "2026-11-23",
     "home": "Monza",
@@ -2336,13 +2320,13 @@
    }
   ],
   "summary": {
-   "n": 109,
-   "plenos": 65,
-   "parciales": 15,
-   "fallos": 29,
-   "fav_hits": 65,
-   "fav_rate": 0.596,
-   "brier": 0.535
+   "n": 117,
+   "plenos": 70,
+   "parciales": 16,
+   "fallos": 31,
+   "fav_hits": 70,
+   "fav_rate": 0.598,
+   "brier": 0.534
   }
  }
 }
