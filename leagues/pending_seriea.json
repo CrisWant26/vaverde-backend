@@ -9,27 +9,5 @@
   "likely_score": "2-0",
   "xg_home": 2.07,
   "xg_away": 0.66
- },
- {
-  "date": "2026-11-30",
-  "home": "Cagliari",
-  "away": "Milan",
-  "p_home": 0.223,
-  "p_draw": 0.266,
-  "p_away": 0.511,
-  "likely_score": "0-1",
-  "xg_home": 0.98,
-  "xg_away": 1.7
- },
- {
-  "date": "2026-11-30",
-  "home": "Lecce",
-  "away": "Atalanta",
-  "p_home": 0.217,
-  "p_draw": 0.265,
-  "p_away": 0.517,
-  "likely_score": "0-1",
-  "xg_home": 0.93,
-  "xg_away": 1.69
  }
 ]

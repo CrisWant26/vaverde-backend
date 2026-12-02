@@ -2221,5 +2221,43 @@
   "p_fav": 0.367,
   "p_outcome": 0.334,
   "score_outcome": "draw"
+ },
+ {
+  "date": "2026-11-30",
+  "home": "Cagliari",
+  "away": "Milan",
+  "p_home": 0.223,
+  "p_draw": 0.266,
+  "p_away": 0.511,
+  "likely_score": "0-1",
+  "xg_home": 0.98,
+  "xg_away": 1.7,
+  "real_home": 0,
+  "real_away": 1,
+  "outcome": "away",
+  "fav_hit": true,
+  "tier": "pleno",
+  "p_fav": 0.511,
+  "p_outcome": 0.511,
+  "score_outcome": "away"
+ },
+ {
+  "date": "2026-11-30",
+  "home": "Lecce",
+  "away": "Atalanta",
+  "p_home": 0.217,
+  "p_draw": 0.265,
+  "p_away": 0.517,
+  "likely_score": "0-1",
+  "xg_home": 0.93,
+  "xg_away": 1.69,
+  "real_home": 1,
+  "real_away": 2,
+  "outcome": "away",
+  "fav_hit": true,
+  "tier": "pleno",
+  "p_fav": 0.517,
+  "p_outcome": 0.517,
+  "score_outcome": "away"
  }
 ]

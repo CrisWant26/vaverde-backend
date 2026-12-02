@@ -1993,5 +1993,43 @@
   "p_fav": 0.453,
   "p_outcome": 0.453,
   "score_outcome": "draw"
+ },
+ {
+  "date": "2026-11-30",
+  "home": "Benfica",
+  "away": "Famalicao",
+  "p_home": 0.816,
+  "p_draw": 0.128,
+  "p_away": 0.056,
+  "likely_score": "2-0",
+  "xg_home": 2.51,
+  "xg_away": 0.66,
+  "real_home": 4,
+  "real_away": 0,
+  "outcome": "home",
+  "fav_hit": true,
+  "tier": "pleno",
+  "p_fav": 0.816,
+  "p_outcome": 0.816,
+  "score_outcome": "home"
+ },
+ {
+  "date": "2026-11-30",
+  "home": "Casa Pia",
+  "away": "Sp Braga",
+  "p_home": 0.202,
+  "p_draw": 0.248,
+  "p_away": 0.55,
+  "likely_score": "0-1",
+  "xg_home": 0.9,
+  "xg_away": 1.65,
+  "real_home": 1,
+  "real_away": 1,
+  "outcome": "draw",
+  "fav_hit": false,
+  "tier": "fallo",
+  "p_fav": 0.55,
+  "p_outcome": 0.248,
+  "score_outcome": "away"
  }
 ]

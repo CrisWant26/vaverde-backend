@@ -22,14 +22,25 @@
   "xg_away": 1.21
  },
  {
-  "date": "2026-11-30",
-  "home": "Espanol",
-  "away": "Getafe",
-  "p_home": 0.434,
-  "p_draw": 0.335,
-  "p_away": 0.231,
+  "date": "2026-12-02",
+  "home": "Barcelona",
+  "away": "Ath Madrid",
+  "p_home": 0.544,
+  "p_draw": 0.26,
+  "p_away": 0.196,
   "likely_score": "1-0",
-  "xg_home": 1.17,
-  "xg_away": 0.87
+  "xg_home": 1.79,
+  "xg_away": 0.98
+ },
+ {
+  "date": "2026-12-02",
+  "home": "Sociedad",
+  "away": "Real Madrid",
+  "p_home": 0.199,
+  "p_draw": 0.245,
+  "p_away": 0.556,
+  "likely_score": "1-1",
+  "xg_home": 1.11,
+  "xg_away": 1.91
  }
 ]

@@ -1,100 +1,53 @@
 {
- "generated_at": "2026-12-01T02:03:57+00:00",
+ "generated_at": "2026-12-02T10:54:04+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Primeira Liga",
- "training_matches": 4005,
- "last_result_date": "2026-11-29",
- "model_brier": 0.1925,
+ "training_matches": 4007,
+ "last_result_date": "2026-11-30",
+ "model_brier": 0.1922,
  "model_brier_baseline": 0.2435,
- "matches": [
-  {
-   "date": "2026-11-30",
-   "home": "Benfica",
-   "away": "Famalicao",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.817,
-   "p_draw": 0.127,
-   "p_away": 0.056,
-   "p_over25": 0.613,
-   "p_btts": 0.442,
-   "xg_home": 2.51,
-   "xg_away": 0.66,
-   "likely_score": "2-0",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 7.3,
-     "corners_against": 2.4,
-     "shots_on_target_for": 5.6,
-     "shots_on_target_against": 2.5,
-     "yellow_cards_for": 1.8,
-     "yellow_cards_against": 3.0
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 5.2,
-     "corners_against": 3.7,
-     "shots_on_target_for": 3.4,
-     "shots_on_target_against": 3.3,
-     "yellow_cards_for": 2.3,
-     "yellow_cards_against": 2.8
-    },
-    "liga": {
-     "partidos": 619,
-     "corners_total": 9.3,
-     "shots_on_target_total": 8.2,
-     "yellow_cards_total": 4.9
-    }
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "home": "Casa Pia",
-   "away": "Sp Braga",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.203,
-   "p_draw": 0.248,
-   "p_away": 0.549,
-   "p_over25": 0.469,
-   "p_btts": 0.48,
-   "xg_home": 0.9,
-   "xg_away": 1.65,
-   "likely_score": "0-1",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 3.6,
-     "corners_against": 6.8,
-     "shots_on_target_for": 2.7,
-     "shots_on_target_against": 5.9,
-     "yellow_cards_for": 2.1,
-     "yellow_cards_against": 1.9
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 5.2,
-     "corners_against": 2.4,
-     "shots_on_target_for": 4.0,
-     "shots_on_target_against": 2.6,
-     "yellow_cards_for": 2.2,
-     "yellow_cards_against": 2.7
-    },
-    "liga": {
-     "partidos": 619,
-     "corners_total": 9.3,
-     "shots_on_target_total": 8.2,
-     "yellow_cards_total": 4.9
-    }
-   }
-  }
- ],
+ "matches": [],
  "champion_probs": null,
  "history": {
   "matches": [
+   {
+    "date": "2026-11-30",
+    "home": "Benfica",
+    "away": "Famalicao",
+    "p_home": 0.816,
+    "p_draw": 0.128,
+    "p_away": 0.056,
+    "likely_score": "2-0",
+    "xg_home": 2.51,
+    "xg_away": 0.66,
+    "real_home": 4,
+    "real_away": 0,
+    "outcome": "home",
+    "fav_hit": true,
+    "tier": "pleno",
+    "p_fav": 0.816,
+    "p_outcome": 0.816,
+    "score_outcome": "home"
+   },
+   {
+    "date": "2026-11-30",
+    "home": "Casa Pia",
+    "away": "Sp Braga",
+    "p_home": 0.202,
+    "p_draw": 0.248,
+    "p_away": 0.55,
+    "likely_score": "0-1",
+    "xg_home": 0.9,
+    "xg_away": 1.65,
+    "real_home": 1,
+    "real_away": 1,
+    "outcome": "draw",
+    "fav_hit": false,
+    "tier": "fallo",
+    "p_fav": 0.55,
+    "p_outcome": 0.248,
+    "score_outcome": "away"
+   },
    {
     "date": "2026-11-29",
     "home": "Porto",
@@ -2092,13 +2045,13 @@
    }
   ],
   "summary": {
-   "n": 105,
-   "plenos": 54,
+   "n": 107,
+   "plenos": 55,
    "parciales": 16,
-   "fallos": 35,
-   "fav_hits": 54,
+   "fallos": 36,
+   "fav_hits": 55,
    "fav_rate": 0.514,
-   "brier": 0.559
+   "brier": 0.558
   }
  }
 }

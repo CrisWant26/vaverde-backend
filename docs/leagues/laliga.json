@@ -1,45 +1,87 @@
 {
- "generated_at": "2026-12-01T02:04:47+00:00",
+ "generated_at": "2026-12-02T10:54:52+00:00",
  "model": "poisson-elo-calibrado",
  "league": "LaLiga",
- "training_matches": 5064,
- "last_result_date": "2026-11-29",
- "model_brier": 0.2115,
- "model_brier_baseline": 0.2482,
+ "training_matches": 5065,
+ "last_result_date": "2026-11-30",
+ "model_brier": 0.2118,
+ "model_brier_baseline": 0.2481,
  "matches": [
   {
-   "date": "2026-11-30",
-   "home": "Espanol",
-   "away": "Getafe",
+   "date": "2026-12-02",
+   "home": "Barcelona",
+   "away": "Ath Madrid",
    "city": "",
    "neutral": false,
-   "p_home": 0.431,
-   "p_draw": 0.338,
-   "p_away": 0.231,
-   "p_over25": 0.334,
-   "p_btts": 0.401,
-   "xg_home": 1.17,
-   "xg_away": 0.87,
+   "p_home": 0.544,
+   "p_draw": 0.26,
+   "p_away": 0.196,
+   "p_over25": 0.525,
+   "p_btts": 0.522,
+   "xg_home": 1.79,
+   "xg_away": 0.98,
    "likely_score": "1-0",
    "trends": {
     "n_partidos": 10,
     "home": {
      "partidos": 10,
-     "corners_for": 3.6,
-     "corners_against": 6.3,
-     "shots_on_target_for": 3.2,
-     "shots_on_target_against": 4.8,
-     "yellow_cards_for": 2.7,
-     "yellow_cards_against": 3.4
+     "corners_for": 6.9,
+     "corners_against": 2.5,
+     "shots_on_target_for": 7.8,
+     "shots_on_target_against": 3.8,
+     "yellow_cards_for": 1.8,
+     "yellow_cards_against": 2.8
     },
     "away": {
      "partidos": 10,
-     "corners_for": 3.6,
-     "corners_against": 6.2,
-     "shots_on_target_for": 2.8,
+     "corners_for": 5.4,
+     "corners_against": 3.2,
+     "shots_on_target_for": 6.5,
+     "shots_on_target_against": 3.1,
+     "yellow_cards_for": 2.5,
+     "yellow_cards_against": 1.7
+    },
+    "liga": {
+     "partidos": 761,
+     "corners_total": 9.6,
+     "shots_on_target_total": 8.7,
+     "yellow_cards_total": 4.4
+    }
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "home": "Sociedad",
+   "away": "Real Madrid",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.199,
+   "p_draw": 0.245,
+   "p_away": 0.556,
+   "p_over25": 0.581,
+   "p_btts": 0.572,
+   "xg_home": 1.11,
+   "xg_away": 1.91,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 6.6,
+     "corners_against": 5.4,
+     "shots_on_target_for": 5.5,
      "shots_on_target_against": 5.6,
-     "yellow_cards_for": 3.0,
-     "yellow_cards_against": 1.9
+     "yellow_cards_for": 1.8,
+     "yellow_cards_against": 2.3
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 6.5,
+     "corners_against": 3.1,
+     "shots_on_target_for": 6.7,
+     "shots_on_target_against": 4.3,
+     "yellow_cards_for": 2.2,
+     "yellow_cards_against": 2.5
     },
     "liga": {
      "partidos": 761,
@@ -53,6 +95,25 @@
  "champion_probs": null,
  "history": {
   "matches": [
+   {
+    "date": "2026-11-30",
+    "home": "Espanol",
+    "away": "Getafe",
+    "p_home": 0.434,
+    "p_draw": 0.335,
+    "p_away": 0.231,
+    "likely_score": "1-0",
+    "xg_home": 1.17,
+    "xg_away": 0.87,
+    "real_home": 0,
+    "real_away": 0,
+    "outcome": "draw",
+    "fav_hit": false,
+    "tier": "parcial",
+    "p_fav": 0.434,
+    "p_outcome": 0.335,
+    "score_outcome": "home"
+   },
    {
     "date": "2026-11-29",
     "home": "Sociedad",
@@ -2411,12 +2472,12 @@
    }
   ],
   "summary": {
-   "n": 124,
+   "n": 125,
    "plenos": 70,
-   "parciales": 21,
+   "parciales": 22,
    "fallos": 33,
    "fav_hits": 70,
-   "fav_rate": 0.565,
+   "fav_rate": 0.56,
    "brier": 0.56
   }
  }
