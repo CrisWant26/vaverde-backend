@@ -2373,5 +2373,43 @@
   "p_fav": 0.434,
   "p_outcome": 0.335,
   "score_outcome": "home"
+ },
+ {
+  "date": "2026-12-02",
+  "home": "Barcelona",
+  "away": "Ath Madrid",
+  "p_home": 0.544,
+  "p_draw": 0.26,
+  "p_away": 0.196,
+  "likely_score": "1-0",
+  "xg_home": 1.79,
+  "xg_away": 0.98,
+  "real_home": 2,
+  "real_away": 1,
+  "outcome": "home",
+  "fav_hit": true,
+  "tier": "pleno",
+  "p_fav": 0.544,
+  "p_outcome": 0.544,
+  "score_outcome": "home"
+ },
+ {
+  "date": "2026-12-02",
+  "home": "Sociedad",
+  "away": "Real Madrid",
+  "p_home": 0.199,
+  "p_draw": 0.245,
+  "p_away": 0.556,
+  "likely_score": "1-1",
+  "xg_home": 1.11,
+  "xg_away": 1.91,
+  "real_home": 0,
+  "real_away": 4,
+  "outcome": "away",
+  "fav_hit": false,
+  "tier": "pleno",
+  "p_fav": 0.556,
+  "p_outcome": 0.556,
+  "score_outcome": "draw"
  }
 ]
