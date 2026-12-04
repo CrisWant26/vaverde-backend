@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T13:21:57+00:00",
+ "generated_at": "2026-12-04T19:42:54+00:00",
  "model": "poisson-elo-calibrado",
  "training_matches": 11911,
  "last_result_date": "2026-11-17",
@@ -11,14 +11,14 @@
    "elo": 2327,
    "p_advance": 1.0,
    "p_final": 1.0,
-   "p_champion": 0.568
+   "p_champion": 0.575
   },
   {
    "team": "Argentina",
    "elo": 2249,
    "p_advance": 1.0,
    "p_final": 1.0,
-   "p_champion": 0.432
+   "p_champion": 0.425
   }
  ],
  "history": {
