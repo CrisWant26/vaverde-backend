@@ -1,12 +1,391 @@
 {
- "generated_at": "2026-12-03T15:04:46+00:00",
+ "generated_at": "2026-12-04T20:51:22+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Primeira Liga",
  "training_matches": 4007,
  "last_result_date": "2026-11-30",
  "model_brier": 0.1922,
  "model_brier_baseline": 0.2435,
- "matches": [],
+ "matches": [
+  {
+   "date": "2026-12-04",
+   "home": "Sp Lisbon",
+   "away": "Maritimo",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.863,
+   "p_draw": 0.1,
+   "p_away": 0.037,
+   "p_over25": 0.64,
+   "p_btts": 0.413,
+   "xg_home": 2.71,
+   "xg_away": 0.58,
+   "likely_score": "2-0",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 5.4,
+     "corners_against": 2.6,
+     "shots_on_target_for": 5.6,
+     "shots_on_target_against": 3.0,
+     "yellow_cards_for": 2.1,
+     "yellow_cards_against": 2.2
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 4.0,
+     "corners_against": 3.9,
+     "shots_on_target_for": 3.4,
+     "shots_on_target_against": 5.9,
+     "yellow_cards_for": 2.3,
+     "yellow_cards_against": 2.8
+    },
+    "liga": {
+     "partidos": 620,
+     "corners_total": 9.3,
+     "shots_on_target_total": 8.2,
+     "yellow_cards_total": 4.9
+    }
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Sp Braga",
+   "away": "Arouca",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.664,
+   "p_draw": 0.207,
+   "p_away": 0.129,
+   "p_over25": 0.543,
+   "p_btts": 0.492,
+   "xg_home": 2.01,
+   "xg_away": 0.84,
+   "likely_score": "2-0",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 6.2,
+     "corners_against": 2.4,
+     "shots_on_target_for": 4.0,
+     "shots_on_target_against": 2.8,
+     "yellow_cards_for": 2.2,
+     "yellow_cards_against": 2.7
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 3.6,
+     "corners_against": 5.3,
+     "shots_on_target_for": 3.7,
+     "shots_on_target_against": 4.2,
+     "yellow_cards_for": 2.6,
+     "yellow_cards_against": 2.6
+    },
+    "liga": {
+     "partidos": 620,
+     "corners_total": 9.3,
+     "shots_on_target_total": 8.2,
+     "yellow_cards_total": 4.9
+    }
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Santa Clara",
+   "away": "Porto",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.142,
+   "p_draw": 0.225,
+   "p_away": 0.633,
+   "p_over25": 0.438,
+   "p_btts": 0.401,
+   "xg_home": 0.66,
+   "xg_away": 1.77,
+   "likely_score": "0-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 3.8,
+     "corners_against": 5.6,
+     "shots_on_target_for": 3.3,
+     "shots_on_target_against": 3.0,
+     "yellow_cards_for": 3.2,
+     "yellow_cards_against": 2.7
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 6.4,
+     "corners_against": 2.5,
+     "shots_on_target_for": 6.9,
+     "shots_on_target_against": 2.7,
+     "yellow_cards_for": 1.6,
+     "yellow_cards_against": 1.3
+    },
+    "liga": {
+     "partidos": 620,
+     "corners_total": 9.3,
+     "shots_on_target_total": 8.2,
+     "yellow_cards_total": 4.9
+    }
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Nacional",
+   "away": "Benfica",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.081,
+   "p_draw": 0.119,
+   "p_away": 0.8,
+   "p_over25": 0.619,
+   "p_btts": 0.451,
+   "xg_home": 0.67,
+   "xg_away": 2.52,
+   "likely_score": "0-2",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 3.7,
+     "corners_against": 5.8,
+     "shots_on_target_for": 3.3,
+     "shots_on_target_against": 5.5,
+     "yellow_cards_for": 1.7,
+     "yellow_cards_against": 2.6
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 7.9,
+     "corners_against": 2.6,
+     "shots_on_target_for": 5.6,
+     "shots_on_target_against": 2.6,
+     "yellow_cards_for": 1.8,
+     "yellow_cards_against": 2.9
+    },
+    "liga": {
+     "partidos": 620,
+     "corners_total": 9.3,
+     "shots_on_target_total": 8.2,
+     "yellow_cards_total": 4.9
+    }
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Famalicao",
+   "away": "Academico Viseu",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.496,
+   "p_draw": 0.283,
+   "p_away": 0.221,
+   "p_over25": 0.449,
+   "p_btts": 0.48,
+   "xg_home": 1.52,
+   "xg_away": 0.96,
+   "likely_score": "1-0",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 5.0,
+     "corners_against": 4.5,
+     "shots_on_target_for": 3.1,
+     "shots_on_target_against": 3.7,
+     "yellow_cards_for": 2.4,
+     "yellow_cards_against": 2.6
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 3.6,
+     "corners_against": 5.5,
+     "shots_on_target_for": 4.2,
+     "shots_on_target_against": 5.2,
+     "yellow_cards_for": 2.9,
+     "yellow_cards_against": 1.7
+    },
+    "liga": {
+     "partidos": 620,
+     "corners_total": 9.3,
+     "shots_on_target_total": 8.2,
+     "yellow_cards_total": 4.9
+    }
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Estoril",
+   "away": "Guimaraes",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.342,
+   "p_draw": 0.284,
+   "p_away": 0.374,
+   "p_over25": 0.476,
+   "p_btts": 0.525,
+   "xg_home": 1.26,
+   "xg_away": 1.31,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 4.4,
+     "corners_against": 4.5,
+     "shots_on_target_for": 4.8,
+     "shots_on_target_against": 5.4,
+     "yellow_cards_for": 2.2,
+     "yellow_cards_against": 1.4
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 6.1,
+     "corners_against": 3.9,
+     "shots_on_target_for": 4.9,
+     "shots_on_target_against": 2.8,
+     "yellow_cards_for": 2.8,
+     "yellow_cards_against": 2.5
+    },
+    "liga": {
+     "partidos": 620,
+     "corners_total": 9.3,
+     "shots_on_target_total": 8.2,
+     "yellow_cards_total": 4.9
+    }
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Rio Ave",
+   "away": "Casa Pia",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.445,
+   "p_draw": 0.314,
+   "p_away": 0.241,
+   "p_over25": 0.388,
+   "p_btts": 0.442,
+   "xg_home": 1.32,
+   "xg_away": 0.92,
+   "likely_score": "1-0",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 3.6,
+     "corners_against": 5.8,
+     "shots_on_target_for": 3.5,
+     "shots_on_target_against": 5.1,
+     "yellow_cards_for": 2.0,
+     "yellow_cards_against": 1.3
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 3.7,
+     "corners_against": 7.7,
+     "shots_on_target_for": 3.1,
+     "shots_on_target_against": 5.5,
+     "yellow_cards_for": 2.1,
+     "yellow_cards_against": 2.1
+    },
+    "liga": {
+     "partidos": 620,
+     "corners_total": 9.3,
+     "shots_on_target_total": 8.2,
+     "yellow_cards_total": 4.9
+    }
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Estrela",
+   "away": "Gil Vicente",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.324,
+   "p_draw": 0.312,
+   "p_away": 0.364,
+   "p_over25": 0.403,
+   "p_btts": 0.465,
+   "xg_home": 1.1,
+   "xg_away": 1.19,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 4.3,
+     "corners_against": 5.5,
+     "shots_on_target_for": 3.4,
+     "shots_on_target_against": 4.5,
+     "yellow_cards_for": 2.2,
+     "yellow_cards_against": 2.3
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 3.5,
+     "corners_against": 5.0,
+     "shots_on_target_for": 3.5,
+     "shots_on_target_against": 2.8,
+     "yellow_cards_for": 2.2,
+     "yellow_cards_against": 2.0
+    },
+    "liga": {
+     "partidos": 620,
+     "corners_total": 9.3,
+     "shots_on_target_total": 8.2,
+     "yellow_cards_total": 4.9
+    }
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Alverca",
+   "away": "Moreirense",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.426,
+   "p_draw": 0.305,
+   "p_away": 0.269,
+   "p_over25": 0.417,
+   "p_btts": 0.47,
+   "xg_home": 1.33,
+   "xg_away": 1.02,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 4.7,
+     "corners_against": 4.6,
+     "shots_on_target_for": 3.8,
+     "shots_on_target_against": 4.1,
+     "yellow_cards_for": 1.9,
+     "yellow_cards_against": 1.8
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 2.7,
+     "corners_against": 5.5,
+     "shots_on_target_for": 3.1,
+     "shots_on_target_against": 4.6,
+     "yellow_cards_for": 1.8,
+     "yellow_cards_against": 2.1
+    },
+    "liga": {
+     "partidos": 620,
+     "corners_total": 9.3,
+     "shots_on_target_total": 8.2,
+     "yellow_cards_total": 4.9
+    }
+   }
+  }
+ ],
  "champion_probs": null,
  "history": {
   "matches": [

@@ -2240,5 +2240,24 @@
   "p_fav": 0.553,
   "p_outcome": 0.553,
   "score_outcome": "home"
+ },
+ {
+  "date": "2026-12-03",
+  "home": "Tottenham",
+  "away": "Fulham",
+  "p_home": 0.518,
+  "p_draw": 0.239,
+  "p_away": 0.243,
+  "likely_score": "1-1",
+  "xg_home": 1.85,
+  "xg_away": 1.11,
+  "real_home": 1,
+  "real_away": 1,
+  "outcome": "draw",
+  "fav_hit": true,
+  "tier": "fallo",
+  "p_fav": 0.518,
+  "p_outcome": 0.239,
+  "score_outcome": "draw"
  }
 ]
