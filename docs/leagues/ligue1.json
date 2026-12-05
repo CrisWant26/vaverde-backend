@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:53:24+00:00",
+ "generated_at": "2026-12-05T20:32:41+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Ligue 1",
  "training_matches": 4713,
@@ -7,48 +7,6 @@
  "model_brier": 0.2214,
  "model_brier_baseline": 0.2474,
  "matches": [
-  {
-   "date": "2026-12-04",
-   "home": "Toulouse",
-   "away": "Paris SG",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.171,
-   "p_draw": 0.209,
-   "p_away": 0.62,
-   "p_over25": 0.587,
-   "p_btts": 0.522,
-   "xg_home": 0.89,
-   "xg_away": 2.15,
-   "likely_score": "0-2",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 4.2,
-     "corners_against": 4.5,
-     "shots_on_target_for": 5.2,
-     "shots_on_target_against": 4.3,
-     "yellow_cards_for": 2.0,
-     "yellow_cards_against": 1.8
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 5.5,
-     "corners_against": 2.8,
-     "shots_on_target_for": 8.6,
-     "shots_on_target_against": 3.8,
-     "yellow_cards_for": 1.0,
-     "yellow_cards_against": 1.5
-    },
-    "liga": {
-     "partidos": 612,
-     "corners_total": 9.4,
-     "shots_on_target_total": 9.0,
-     "yellow_cards_total": 3.6
-    }
-   }
-  },
   {
    "date": "2026-12-05",
    "home": "Strasbourg",

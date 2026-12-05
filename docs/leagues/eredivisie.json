@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:51:46+00:00",
+ "generated_at": "2026-12-05T20:30:51+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Eredivisie",
  "training_matches": 4030,
@@ -7,48 +7,6 @@
  "model_brier": 0.2083,
  "model_brier_baseline": 0.2447,
  "matches": [
-  {
-   "date": "2026-12-04",
-   "home": "Telstar",
-   "away": "Groningen",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.401,
-   "p_draw": 0.283,
-   "p_away": 0.316,
-   "p_over25": 0.533,
-   "p_btts": 0.568,
-   "xg_home": 1.49,
-   "xg_away": 1.32,
-   "likely_score": "1-1",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 4.8,
-     "corners_against": 6.6,
-     "shots_on_target_for": 4.4,
-     "shots_on_target_against": 5.9,
-     "yellow_cards_for": 1.1,
-     "yellow_cards_against": 1.6
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 4.0,
-     "corners_against": 5.4,
-     "shots_on_target_for": 6.2,
-     "shots_on_target_against": 5.2,
-     "yellow_cards_for": 1.3,
-     "yellow_cards_against": 1.5
-    },
-    "liga": {
-     "partidos": 622,
-     "corners_total": 10.2,
-     "shots_on_target_total": 10.1,
-     "yellow_cards_total": 3.0
-    }
-   }
-  },
   {
    "date": "2026-12-05",
    "home": "For Sittard",

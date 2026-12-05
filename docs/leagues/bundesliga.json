@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:53:48+00:00",
+ "generated_at": "2026-12-05T20:33:07+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Bundesliga",
  "training_matches": 4066,
@@ -7,48 +7,6 @@
  "model_brier": 0.2138,
  "model_brier_baseline": 0.2434,
  "matches": [
-  {
-   "date": "2026-12-04",
-   "home": "Bayern Munich",
-   "away": "Paderborn",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.894,
-   "p_draw": 0.081,
-   "p_away": 0.024,
-   "p_over25": 0.835,
-   "p_btts": 0.424,
-   "xg_home": 4.02,
-   "xg_away": 0.56,
-   "likely_score": "4-0",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 7.7,
-     "corners_against": 3.1,
-     "shots_on_target_for": 7.7,
-     "shots_on_target_against": 3.1,
-     "yellow_cards_for": 0.9,
-     "yellow_cards_against": 2.2
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 4.4,
-     "corners_against": 5.0,
-     "shots_on_target_for": 4.3,
-     "shots_on_target_against": 5.5,
-     "yellow_cards_for": 1.0,
-     "yellow_cards_against": 1.5
-    },
-    "liga": {
-     "partidos": 612,
-     "corners_total": 9.8,
-     "shots_on_target_total": 9.5,
-     "yellow_cards_total": 3.8
-    }
-   }
-  },
   {
    "date": "2026-12-05",
    "home": "Ein Frankfurt",

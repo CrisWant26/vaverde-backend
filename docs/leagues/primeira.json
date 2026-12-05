@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:51:22+00:00",
+ "generated_at": "2026-12-05T20:30:25+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Primeira Liga",
  "training_matches": 4007,
@@ -7,48 +7,6 @@
  "model_brier": 0.1922,
  "model_brier_baseline": 0.2435,
  "matches": [
-  {
-   "date": "2026-12-04",
-   "home": "Sp Lisbon",
-   "away": "Maritimo",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.863,
-   "p_draw": 0.1,
-   "p_away": 0.037,
-   "p_over25": 0.64,
-   "p_btts": 0.413,
-   "xg_home": 2.71,
-   "xg_away": 0.58,
-   "likely_score": "2-0",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 5.4,
-     "corners_against": 2.6,
-     "shots_on_target_for": 5.6,
-     "shots_on_target_against": 3.0,
-     "yellow_cards_for": 2.1,
-     "yellow_cards_against": 2.2
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 4.0,
-     "corners_against": 3.9,
-     "shots_on_target_for": 3.4,
-     "shots_on_target_against": 5.9,
-     "yellow_cards_for": 2.3,
-     "yellow_cards_against": 2.8
-    },
-    "liga": {
-     "partidos": 620,
-     "corners_total": 9.3,
-     "shots_on_target_total": 8.2,
-     "yellow_cards_total": 4.9
-    }
-   }
-  },
   {
    "date": "2026-12-05",
    "home": "Sp Braga",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:53:00+00:00",
+ "generated_at": "2026-12-05T20:32:14+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Serie A",
  "training_matches": 5070,
@@ -7,48 +7,6 @@
  "model_brier": 0.209,
  "model_brier_baseline": 0.2397,
  "matches": [
-  {
-   "date": "2026-12-04",
-   "home": "Bologna",
-   "away": "Roma",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.236,
-   "p_draw": 0.275,
-   "p_away": 0.488,
-   "p_over25": 0.484,
-   "p_btts": 0.502,
-   "xg_home": 0.98,
-   "xg_away": 1.64,
-   "likely_score": "0-1",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 4.9,
-     "corners_against": 4.5,
-     "shots_on_target_for": 4.7,
-     "shots_on_target_against": 3.7,
-     "yellow_cards_for": 2.0,
-     "yellow_cards_against": 2.0
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 6.4,
-     "corners_against": 3.7,
-     "shots_on_target_for": 6.3,
-     "shots_on_target_against": 4.7,
-     "yellow_cards_for": 2.0,
-     "yellow_cards_against": 1.5
-    },
-    "liga": {
-     "partidos": 760,
-     "corners_total": 9.2,
-     "shots_on_target_total": 8.4,
-     "yellow_cards_total": 3.6
-    }
-   }
-  },
   {
    "date": "2026-12-05",
    "home": "Napoli",
