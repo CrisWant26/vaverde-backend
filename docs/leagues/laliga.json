@@ -1,55 +1,12 @@
 {
- "generated_at": "2026-12-08T02:00:55+00:00",
+ "generated_at": "2026-12-08T23:34:32+00:00",
  "model": "poisson-elo-calibrado",
  "league": "LaLiga",
  "training_matches": 5076,
  "last_result_date": "2026-12-07",
  "model_brier": 0.2119,
  "model_brier_baseline": 0.2482,
- "matches": [
-  {
-   "date": "2026-12-07",
-   "home": "Sevilla",
-   "away": "Malaga",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.614,
-   "p_draw": 0.245,
-   "p_away": 0.14,
-   "p_over25": 0.468,
-   "p_btts": 0.448,
-   "xg_home": 1.77,
-   "xg_away": 0.78,
-   "likely_score": "1-0",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 3.8,
-     "corners_against": 3.1,
-     "shots_on_target_for": 5.5,
-     "shots_on_target_against": 4.8,
-     "yellow_cards_for": 2.9,
-     "yellow_cards_against": 2.0
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 5.0,
-     "corners_against": 5.4,
-     "shots_on_target_for": 4.0,
-     "shots_on_target_against": 6.3,
-     "yellow_cards_for": 2.0,
-     "yellow_cards_against": 2.6
-    },
-    "liga": {
-     "partidos": 761,
-     "corners_total": 9.7,
-     "shots_on_target_total": 8.7,
-     "yellow_cards_total": 4.4
-    }
-   }
-  }
- ],
+ "matches": [],
  "champion_probs": null,
  "history": {
   "matches": [

@@ -1,55 +1,12 @@
 {
- "generated_at": "2026-12-08T02:00:19+00:00",
+ "generated_at": "2026-12-08T23:33:58+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Primeira Liga",
  "training_matches": 4015,
  "last_result_date": "2026-12-07",
  "model_brier": 0.1915,
  "model_brier_baseline": 0.2434,
- "matches": [
-  {
-   "date": "2026-12-07",
-   "home": "Alverca",
-   "away": "Moreirense",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.45,
-   "p_draw": 0.293,
-   "p_away": 0.257,
-   "p_over25": 0.443,
-   "p_btts": 0.487,
-   "xg_home": 1.42,
-   "xg_away": 1.03,
-   "likely_score": "1-1",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 4.3,
-     "corners_against": 4.7,
-     "shots_on_target_for": 4.1,
-     "shots_on_target_against": 3.8,
-     "yellow_cards_for": 1.9,
-     "yellow_cards_against": 2.0
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 3.0,
-     "corners_against": 5.0,
-     "shots_on_target_for": 3.0,
-     "shots_on_target_against": 5.0,
-     "yellow_cards_for": 1.8,
-     "yellow_cards_against": 2.3
-    },
-    "liga": {
-     "partidos": 619,
-     "corners_total": 9.3,
-     "shots_on_target_total": 8.2,
-     "yellow_cards_total": 4.9
-    }
-   }
-  }
- ],
+ "matches": [],
  "champion_probs": null,
  "history": {
   "matches": [

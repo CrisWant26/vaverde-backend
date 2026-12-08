@@ -1,97 +1,12 @@
 {
- "generated_at": "2026-12-08T02:01:33+00:00",
+ "generated_at": "2026-12-08T23:35:08+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Serie A",
  "training_matches": 5080,
  "last_result_date": "2026-12-07",
  "model_brier": 0.2096,
  "model_brier_baseline": 0.2401,
- "matches": [
-  {
-   "date": "2026-12-07",
-   "home": "Fiorentina",
-   "away": "Cagliari",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.518,
-   "p_draw": 0.274,
-   "p_away": 0.208,
-   "p_over25": 0.51,
-   "p_btts": 0.518,
-   "xg_home": 1.72,
-   "xg_away": 1.0,
-   "likely_score": "1-0",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 5.5,
-     "corners_against": 4.7,
-     "shots_on_target_for": 5.4,
-     "shots_on_target_against": 5.3,
-     "yellow_cards_for": 2.2,
-     "yellow_cards_against": 1.8
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 3.1,
-     "corners_against": 7.3,
-     "shots_on_target_for": 3.2,
-     "shots_on_target_against": 6.8,
-     "yellow_cards_for": 1.7,
-     "yellow_cards_against": 0.8
-    },
-    "liga": {
-     "partidos": 760,
-     "corners_total": 9.2,
-     "shots_on_target_total": 8.4,
-     "yellow_cards_total": 3.6
-    }
-   }
-  },
-  {
-   "date": "2026-12-07",
-   "home": "Venezia",
-   "away": "Sassuolo",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.317,
-   "p_draw": 0.297,
-   "p_away": 0.386,
-   "p_over25": 0.473,
-   "p_btts": 0.519,
-   "xg_home": 1.18,
-   "xg_away": 1.39,
-   "likely_score": "1-1",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 4.4,
-     "corners_against": 5.9,
-     "shots_on_target_for": 4.2,
-     "shots_on_target_against": 5.5,
-     "yellow_cards_for": 2.1,
-     "yellow_cards_against": 1.0
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 3.3,
-     "corners_against": 6.0,
-     "shots_on_target_for": 3.3,
-     "shots_on_target_against": 7.2,
-     "yellow_cards_for": 1.5,
-     "yellow_cards_against": 2.3
-    },
-    "liga": {
-     "partidos": 760,
-     "corners_total": 9.2,
-     "shots_on_target_total": 8.4,
-     "yellow_cards_total": 3.6
-    }
-   }
-  }
- ],
+ "matches": [],
  "champion_probs": null,
  "history": {
   "matches": [
