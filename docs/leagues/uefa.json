@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-06T20:37:28+00:00",
+ "generated_at": "2026-12-08T02:04:39+00:00",
  "model": "poisson-elo-unificado",
  "league": "Champions League",
- "training_matches": 32010,
- "last_result_date": "2026-12-03",
- "model_brier": 0.2151,
+ "training_matches": 32070,
+ "last_result_date": "2026-12-07",
+ "model_brier": 0.213,
  "matches": [],
  "champion_probs": null,
  "history": {
