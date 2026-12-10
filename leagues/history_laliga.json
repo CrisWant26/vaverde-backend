@@ -2601,5 +2601,24 @@
   "p_fav": 0.607,
   "p_outcome": 0.607,
   "score_outcome": "home"
+ },
+ {
+  "date": "2026-10-10",
+  "home": "Vallecano",
+  "away": "Ath Bilbao",
+  "p_home": 0.326,
+  "p_draw": 0.32,
+  "p_away": 0.354,
+  "likely_score": "1-1",
+  "xg_home": 1.13,
+  "xg_away": 1.21,
+  "real_home": 0,
+  "real_away": 5,
+  "outcome": "away",
+  "fav_hit": false,
+  "tier": "pleno",
+  "p_fav": 0.354,
+  "p_outcome": 0.354,
+  "score_outcome": "draw"
  }
 ]

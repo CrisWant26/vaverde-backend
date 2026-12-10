@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T23:34:32+00:00",
+ "generated_at": "2026-12-10T03:03:06+00:00",
  "model": "poisson-elo-calibrado",
  "league": "LaLiga",
- "training_matches": 5076,
+ "training_matches": 5077,
  "last_result_date": "2026-12-07",
- "model_brier": 0.2119,
+ "model_brier": 0.2118,
  "model_brier_baseline": 0.2482,
  "matches": [],
  "champion_probs": null,
@@ -1550,6 +1550,25 @@
     "score_outcome": "home"
    },
    {
+    "date": "2026-10-10",
+    "home": "Vallecano",
+    "away": "Ath Bilbao",
+    "p_home": 0.326,
+    "p_draw": 0.32,
+    "p_away": 0.354,
+    "likely_score": "1-1",
+    "xg_home": 1.13,
+    "xg_away": 1.21,
+    "real_home": 0,
+    "real_away": 5,
+    "outcome": "away",
+    "fav_hit": false,
+    "tier": "pleno",
+    "p_fav": 0.354,
+    "p_outcome": 0.354,
+    "score_outcome": "draw"
+   },
+   {
     "date": "2026-10-09",
     "home": "Malaga",
     "away": "Espanol",
@@ -2615,13 +2634,13 @@
    }
   ],
   "summary": {
-   "n": 137,
-   "plenos": 77,
+   "n": 138,
+   "plenos": 78,
    "parciales": 24,
    "fallos": 36,
-   "fav_hits": 77,
-   "fav_rate": 0.562,
-   "brier": 0.56
+   "fav_hits": 78,
+   "fav_rate": 0.565,
+   "brier": 0.561
   }
  }
 }
