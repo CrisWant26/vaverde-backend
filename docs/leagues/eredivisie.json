@@ -1,12 +1,349 @@
 {
- "generated_at": "2026-12-11T05:53:14+00:00",
+ "generated_at": "2026-12-12T05:55:11+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Eredivisie",
- "training_matches": 4038,
+ "training_matches": 3732,
  "last_result_date": "2026-12-06",
- "model_brier": 0.2096,
- "model_brier_baseline": 0.245,
- "matches": [],
+ "model_brier": 0.2097,
+ "model_brier_baseline": 0.2435,
+ "matches": [
+  {
+   "date": "2026-12-12",
+   "home": "Zwolle",
+   "away": "Excelsior",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.468,
+   "p_draw": 0.268,
+   "p_away": 0.264,
+   "p_over25": 0.573,
+   "p_btts": 0.586,
+   "xg_home": 1.74,
+   "xg_away": 1.24,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 5.5,
+     "corners_against": 6.1,
+     "shots_on_target_for": 4.3,
+     "shots_on_target_against": 5.6,
+     "yellow_cards_for": 1.5,
+     "yellow_cards_against": 1.4
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 4.0,
+     "corners_against": 5.0,
+     "shots_on_target_for": 2.7,
+     "shots_on_target_against": 6.0,
+     "yellow_cards_for": 1.3,
+     "yellow_cards_against": 0.8
+    },
+    "liga": {
+     "partidos": 440,
+     "corners_total": 10.4,
+     "shots_on_target_total": 10.4,
+     "yellow_cards_total": 3.2
+    }
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Heerenveen",
+   "away": "Go Ahead Eagles",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.563,
+   "p_draw": 0.244,
+   "p_away": 0.193,
+   "p_over25": 0.603,
+   "p_btts": 0.575,
+   "xg_home": 2.04,
+   "xg_away": 1.08,
+   "likely_score": "2-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 5.4,
+     "corners_against": 4.8,
+     "shots_on_target_for": 6.2,
+     "shots_on_target_against": 3.2,
+     "yellow_cards_for": 1.1,
+     "yellow_cards_against": 1.3
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 6.5,
+     "corners_against": 4.3,
+     "shots_on_target_for": 5.9,
+     "shots_on_target_against": 5.0,
+     "yellow_cards_for": 1.0,
+     "yellow_cards_against": 1.1
+    },
+    "liga": {
+     "partidos": 440,
+     "corners_total": 10.4,
+     "shots_on_target_total": 10.4,
+     "yellow_cards_total": 3.2
+    }
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Utrecht",
+   "away": "For Sittard",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.53,
+   "p_draw": 0.25,
+   "p_away": 0.22,
+   "p_over25": 0.614,
+   "p_btts": 0.599,
+   "xg_home": 1.99,
+   "xg_away": 1.18,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 4.5,
+     "corners_against": 5.0,
+     "shots_on_target_for": 5.2,
+     "shots_on_target_against": 7.2,
+     "yellow_cards_for": 2.0,
+     "yellow_cards_against": 1.5
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 3.5,
+     "corners_against": 7.8,
+     "shots_on_target_for": 3.5,
+     "shots_on_target_against": 6.4,
+     "yellow_cards_for": 1.7,
+     "yellow_cards_against": 1.6
+    },
+    "liga": {
+     "partidos": 440,
+     "corners_total": 10.4,
+     "shots_on_target_total": 10.4,
+     "yellow_cards_total": 3.2
+    }
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Ajax",
+   "away": "Cambuur",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.821,
+   "p_draw": 0.128,
+   "p_away": 0.051,
+   "p_over25": 0.749,
+   "p_btts": 0.492,
+   "xg_home": 3.2,
+   "xg_away": 0.72,
+   "likely_score": "3-0",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 5.8,
+     "corners_against": 4.9,
+     "shots_on_target_for": 7.1,
+     "shots_on_target_against": 3.6,
+     "yellow_cards_for": 1.6,
+     "yellow_cards_against": 1.1
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 4.3,
+     "corners_against": 5.1,
+     "shots_on_target_for": 5.6,
+     "shots_on_target_against": 5.0,
+     "yellow_cards_for": 2.1,
+     "yellow_cards_against": 2.0
+    },
+    "liga": {
+     "partidos": 440,
+     "corners_total": 10.4,
+     "shots_on_target_total": 10.4,
+     "yellow_cards_total": 3.2
+    }
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "home": "AZ Alkmaar",
+   "away": "Nijmegen",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.541,
+   "p_draw": 0.245,
+   "p_away": 0.214,
+   "p_over25": 0.628,
+   "p_btts": 0.606,
+   "xg_home": 2.05,
+   "xg_away": 1.19,
+   "likely_score": "2-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 6.7,
+     "corners_against": 3.3,
+     "shots_on_target_for": 5.4,
+     "shots_on_target_against": 3.2,
+     "yellow_cards_for": 2.0,
+     "yellow_cards_against": 2.5
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 6.7,
+     "corners_against": 3.5,
+     "shots_on_target_for": 5.1,
+     "shots_on_target_against": 4.2,
+     "yellow_cards_for": 2.0,
+     "yellow_cards_against": 2.3
+    },
+    "liga": {
+     "partidos": 440,
+     "corners_total": 10.4,
+     "shots_on_target_total": 10.4,
+     "yellow_cards_total": 3.2
+    }
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Willem II",
+   "away": "Den Haag",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.443,
+   "p_draw": 0.279,
+   "p_away": 0.278,
+   "p_over25": 0.533,
+   "p_btts": 0.561,
+   "xg_home": 1.59,
+   "xg_away": 1.22,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 3.3,
+     "corners_against": 6.8,
+     "shots_on_target_for": 3.2,
+     "shots_on_target_against": 7.4,
+     "yellow_cards_for": 1.8,
+     "yellow_cards_against": 0.9
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 3.5,
+     "corners_against": 5.6,
+     "shots_on_target_for": 4.9,
+     "shots_on_target_against": 5.9,
+     "yellow_cards_for": 1.8,
+     "yellow_cards_against": 2.4
+    },
+    "liga": {
+     "partidos": 440,
+     "corners_total": 10.4,
+     "shots_on_target_total": 10.4,
+     "yellow_cards_total": 3.2
+    }
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Groningen",
+   "away": "Feyenoord",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.241,
+   "p_draw": 0.266,
+   "p_away": 0.493,
+   "p_over25": 0.543,
+   "p_btts": 0.546,
+   "xg_home": 1.07,
+   "xg_away": 1.78,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 3.7,
+     "corners_against": 5.5,
+     "shots_on_target_for": 6.6,
+     "shots_on_target_against": 5.0,
+     "yellow_cards_for": 1.4,
+     "yellow_cards_against": 1.6
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 6.2,
+     "corners_against": 3.9,
+     "shots_on_target_for": 6.9,
+     "shots_on_target_against": 5.0,
+     "yellow_cards_for": 1.1,
+     "yellow_cards_against": 1.6
+    },
+    "liga": {
+     "partidos": 440,
+     "corners_total": 10.4,
+     "shots_on_target_total": 10.4,
+     "yellow_cards_total": 3.2
+    }
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "home": "PSV Eindhoven",
+   "away": "Telstar",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.827,
+   "p_draw": 0.123,
+   "p_away": 0.051,
+   "p_over25": 0.779,
+   "p_btts": 0.52,
+   "xg_home": 3.35,
+   "xg_away": 0.77,
+   "likely_score": "3-0",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 5.2,
+     "corners_against": 4.6,
+     "shots_on_target_for": 5.5,
+     "shots_on_target_against": 5.9,
+     "yellow_cards_for": 2.0,
+     "yellow_cards_against": 2.3
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 4.9,
+     "corners_against": 6.2,
+     "shots_on_target_for": 4.5,
+     "shots_on_target_against": 5.9,
+     "yellow_cards_for": 1.0,
+     "yellow_cards_against": 1.7
+    },
+    "liga": {
+     "partidos": 440,
+     "corners_total": 10.4,
+     "shots_on_target_total": 10.4,
+     "yellow_cards_total": 3.2
+    }
+   }
+  }
+ ],
  "champion_probs": null,
  "history": {
   "matches": [

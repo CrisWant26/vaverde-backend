@@ -1,1 +1,101 @@
-[]
+[
+ {
+  "date": "2026-12-11",
+  "home": "Auxerre",
+  "away": "Toulouse",
+  "p_home": 0.392,
+  "p_draw": 0.292,
+  "p_away": 0.315,
+  "likely_score": "1-1",
+  "xg_home": 1.3,
+  "xg_away": 1.19
+ },
+ {
+  "date": "2026-12-12",
+  "home": "Nice",
+  "away": "Lens",
+  "p_home": 0.379,
+  "p_draw": 0.295,
+  "p_away": 0.326,
+  "likely_score": "1-1",
+  "xg_home": 1.23,
+  "xg_away": 1.19
+ },
+ {
+  "date": "2026-12-12",
+  "home": "Le Havre",
+  "away": "Le Mans",
+  "p_home": 0.364,
+  "p_draw": 0.294,
+  "p_away": 0.342,
+  "likely_score": "1-1",
+  "xg_home": 1.2,
+  "xg_away": 1.24
+ },
+ {
+  "date": "2026-12-12",
+  "home": "Brest",
+  "away": "Troyes",
+  "p_home": 0.639,
+  "p_draw": 0.22,
+  "p_away": 0.141,
+  "likely_score": "2-0",
+  "xg_home": 2.21,
+  "xg_away": 0.83
+ },
+ {
+  "date": "2026-12-12",
+  "home": "Angers",
+  "away": "Strasbourg",
+  "p_home": 0.313,
+  "p_draw": 0.284,
+  "p_away": 0.403,
+  "likely_score": "1-1",
+  "xg_home": 1.12,
+  "xg_away": 1.44
+ },
+ {
+  "date": "2026-12-12",
+  "home": "Paris SG",
+  "away": "Paris FC",
+  "p_home": 0.648,
+  "p_draw": 0.212,
+  "p_away": 0.14,
+  "likely_score": "2-0",
+  "xg_home": 2.39,
+  "xg_away": 0.92
+ },
+ {
+  "date": "2026-12-13",
+  "home": "Lyon",
+  "away": "Marseille",
+  "p_home": 0.443,
+  "p_draw": 0.273,
+  "p_away": 0.285,
+  "likely_score": "1-1",
+  "xg_home": 1.74,
+  "xg_away": 1.36
+ },
+ {
+  "date": "2026-12-13",
+  "home": "Rennes",
+  "away": "Monaco",
+  "p_home": 0.391,
+  "p_draw": 0.281,
+  "p_away": 0.329,
+  "likely_score": "1-1",
+  "xg_home": 1.5,
+  "xg_away": 1.4
+ },
+ {
+  "date": "2026-12-13",
+  "home": "Lorient",
+  "away": "Lille",
+  "p_home": 0.326,
+  "p_draw": 0.29,
+  "p_away": 0.383,
+  "likely_score": "1-1",
+  "xg_home": 1.1,
+  "xg_away": 1.33
+ }
+]

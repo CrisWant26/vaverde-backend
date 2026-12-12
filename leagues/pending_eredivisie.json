@@ -31,5 +31,93 @@
   "likely_score": "1-1",
   "xg_home": 1.52,
   "xg_away": 1.45
+ },
+ {
+  "date": "2026-12-12",
+  "home": "Zwolle",
+  "away": "Excelsior",
+  "p_home": 0.468,
+  "p_draw": 0.268,
+  "p_away": 0.264,
+  "likely_score": "1-1",
+  "xg_home": 1.74,
+  "xg_away": 1.24
+ },
+ {
+  "date": "2026-12-12",
+  "home": "Heerenveen",
+  "away": "Go Ahead Eagles",
+  "p_home": 0.563,
+  "p_draw": 0.244,
+  "p_away": 0.193,
+  "likely_score": "2-1",
+  "xg_home": 2.04,
+  "xg_away": 1.08
+ },
+ {
+  "date": "2026-12-12",
+  "home": "Utrecht",
+  "away": "For Sittard",
+  "p_home": 0.53,
+  "p_draw": 0.25,
+  "p_away": 0.22,
+  "likely_score": "1-1",
+  "xg_home": 1.99,
+  "xg_away": 1.18
+ },
+ {
+  "date": "2026-12-13",
+  "home": "Ajax",
+  "away": "Cambuur",
+  "p_home": 0.821,
+  "p_draw": 0.128,
+  "p_away": 0.051,
+  "likely_score": "3-0",
+  "xg_home": 3.2,
+  "xg_away": 0.72
+ },
+ {
+  "date": "2026-12-13",
+  "home": "AZ Alkmaar",
+  "away": "Nijmegen",
+  "p_home": 0.541,
+  "p_draw": 0.245,
+  "p_away": 0.214,
+  "likely_score": "2-1",
+  "xg_home": 2.05,
+  "xg_away": 1.19
+ },
+ {
+  "date": "2026-12-13",
+  "home": "Willem II",
+  "away": "Den Haag",
+  "p_home": 0.443,
+  "p_draw": 0.279,
+  "p_away": 0.278,
+  "likely_score": "1-1",
+  "xg_home": 1.59,
+  "xg_away": 1.22
+ },
+ {
+  "date": "2026-12-13",
+  "home": "Groningen",
+  "away": "Feyenoord",
+  "p_home": 0.241,
+  "p_draw": 0.266,
+  "p_away": 0.493,
+  "likely_score": "1-1",
+  "xg_home": 1.07,
+  "xg_away": 1.78
+ },
+ {
+  "date": "2026-12-13",
+  "home": "PSV Eindhoven",
+  "away": "Telstar",
+  "p_home": 0.827,
+  "p_draw": 0.123,
+  "p_away": 0.051,
+  "likely_score": "3-0",
+  "xg_home": 3.35,
+  "xg_away": 0.77
  }
 ]

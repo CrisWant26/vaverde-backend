@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T05:52:27+00:00",
+ "generated_at": "2026-12-12T05:53:07+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Liga MX",
- "training_matches": 4820,
- "last_result_date": "2026-12-07",
- "model_brier": 0.2285,
- "model_brier_baseline": 0.2479,
+ "training_matches": 4821,
+ "last_result_date": "2026-12-11",
+ "model_brier": 0.2286,
+ "model_brier_baseline": 0.248,
  "matches": [],
  "champion_probs": null,
  "history": {

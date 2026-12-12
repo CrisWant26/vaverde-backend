@@ -1,12 +1,433 @@
 {
- "generated_at": "2026-12-11T05:53:57+00:00",
+ "generated_at": "2026-12-12T05:56:06+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Premier League",
  "training_matches": 5066,
  "last_result_date": "2026-12-06",
  "model_brier": 0.22,
  "model_brier_baseline": 0.2437,
- "matches": [],
+ "matches": [
+  {
+   "date": "2026-12-12",
+   "home": "Man City",
+   "away": "Chelsea",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.623,
+   "p_draw": 0.214,
+   "p_away": 0.163,
+   "p_over25": 0.612,
+   "p_btts": 0.553,
+   "xg_home": 2.19,
+   "xg_away": 0.98,
+   "likely_score": "2-0",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 5.6,
+     "corners_against": 4.6,
+     "shots_on_target_for": 5.1,
+     "shots_on_target_against": 4.2,
+     "yellow_cards_for": 1.5,
+     "yellow_cards_against": 2.2
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 5.8,
+     "corners_against": 3.8,
+     "shots_on_target_for": 5.9,
+     "shots_on_target_against": 4.5,
+     "yellow_cards_for": 2.2,
+     "yellow_cards_against": 3.7
+    },
+    "liga": {
+     "partidos": 760,
+     "corners_total": 9.9,
+     "shots_on_target_total": 8.6,
+     "yellow_cards_total": 3.8
+    }
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Liverpool",
+   "away": "Leeds",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.593,
+   "p_draw": 0.213,
+   "p_away": 0.194,
+   "p_over25": 0.646,
+   "p_btts": 0.604,
+   "xg_home": 2.18,
+   "xg_away": 1.14,
+   "likely_score": "2-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 7.2,
+     "corners_against": 4.1,
+     "shots_on_target_for": 4.9,
+     "shots_on_target_against": 3.8,
+     "yellow_cards_for": 2.5,
+     "yellow_cards_against": 2.2
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 4.4,
+     "corners_against": 3.3,
+     "shots_on_target_for": 3.9,
+     "shots_on_target_against": 3.6,
+     "yellow_cards_for": 1.9,
+     "yellow_cards_against": 1.6
+    },
+    "liga": {
+     "partidos": 760,
+     "corners_total": 9.9,
+     "shots_on_target_total": 8.6,
+     "yellow_cards_total": 3.8
+    }
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Ipswich",
+   "away": "Newcastle",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.287,
+   "p_draw": 0.217,
+   "p_away": 0.496,
+   "p_over25": 0.576,
+   "p_btts": 0.578,
+   "xg_home": 1.16,
+   "xg_away": 1.84,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 3.3,
+     "corners_against": 5.1,
+     "shots_on_target_for": 3.1,
+     "shots_on_target_against": 5.3,
+     "yellow_cards_for": 1.9,
+     "yellow_cards_against": 2.5
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 5.6,
+     "corners_against": 3.8,
+     "shots_on_target_for": 3.5,
+     "shots_on_target_against": 4.5,
+     "yellow_cards_for": 3.3,
+     "yellow_cards_against": 2.4
+    },
+    "liga": {
+     "partidos": 760,
+     "corners_total": 9.9,
+     "shots_on_target_total": 8.6,
+     "yellow_cards_total": 3.8
+    }
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Fulham",
+   "away": "Brentford",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.329,
+   "p_draw": 0.236,
+   "p_away": 0.435,
+   "p_over25": 0.544,
+   "p_btts": 0.57,
+   "xg_home": 1.25,
+   "xg_away": 1.61,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 4.9,
+     "corners_against": 5.7,
+     "shots_on_target_for": 4.5,
+     "shots_on_target_against": 3.7,
+     "yellow_cards_for": 2.3,
+     "yellow_cards_against": 1.8
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 4.2,
+     "corners_against": 5.4,
+     "shots_on_target_for": 3.8,
+     "shots_on_target_against": 4.6,
+     "yellow_cards_for": 1.8,
+     "yellow_cards_against": 1.9
+    },
+    "liga": {
+     "partidos": 760,
+     "corners_total": 9.9,
+     "shots_on_target_total": 8.6,
+     "yellow_cards_total": 3.8
+    }
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Crystal Palace",
+   "away": "Man United",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.321,
+   "p_draw": 0.26,
+   "p_away": 0.419,
+   "p_over25": 0.458,
+   "p_btts": 0.504,
+   "xg_home": 1.11,
+   "xg_away": 1.4,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 3.6,
+     "corners_against": 8.3,
+     "shots_on_target_for": 3.9,
+     "shots_on_target_against": 6.5,
+     "yellow_cards_for": 2.4,
+     "yellow_cards_against": 2.1
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 5.7,
+     "corners_against": 5.1,
+     "shots_on_target_for": 5.6,
+     "shots_on_target_against": 6.0,
+     "yellow_cards_for": 2.4,
+     "yellow_cards_against": 1.8
+    },
+    "liga": {
+     "partidos": 760,
+     "corners_total": 9.9,
+     "shots_on_target_total": 8.6,
+     "yellow_cards_total": 3.8
+    }
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Coventry",
+   "away": "Aston Villa",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.348,
+   "p_draw": 0.254,
+   "p_away": 0.398,
+   "p_over25": 0.491,
+   "p_btts": 0.535,
+   "xg_home": 1.23,
+   "xg_away": 1.41,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 3.4,
+     "corners_against": 5.4,
+     "shots_on_target_for": 4.4,
+     "shots_on_target_against": 4.9,
+     "yellow_cards_for": 1.1,
+     "yellow_cards_against": 1.5
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 5.5,
+     "corners_against": 5.1,
+     "shots_on_target_for": 5.3,
+     "shots_on_target_against": 4.6,
+     "yellow_cards_for": 2.3,
+     "yellow_cards_against": 3.3
+    },
+    "liga": {
+     "partidos": 760,
+     "corners_total": 9.9,
+     "shots_on_target_total": 8.6,
+     "yellow_cards_total": 3.8
+    }
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Sunderland",
+   "away": "Nott'm Forest",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.341,
+   "p_draw": 0.276,
+   "p_away": 0.383,
+   "p_over25": 0.422,
+   "p_btts": 0.48,
+   "xg_home": 1.12,
+   "xg_away": 1.25,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 3.0,
+     "corners_against": 6.5,
+     "shots_on_target_for": 2.7,
+     "shots_on_target_against": 5.0,
+     "yellow_cards_for": 1.9,
+     "yellow_cards_against": 2.0
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 4.6,
+     "corners_against": 4.3,
+     "shots_on_target_for": 3.6,
+     "shots_on_target_against": 3.6,
+     "yellow_cards_for": 1.6,
+     "yellow_cards_against": 1.6
+    },
+    "liga": {
+     "partidos": 760,
+     "corners_total": 9.9,
+     "shots_on_target_total": 8.6,
+     "yellow_cards_total": 3.8
+    }
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Brighton",
+   "away": "Everton",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.477,
+   "p_draw": 0.274,
+   "p_away": 0.25,
+   "p_over25": 0.452,
+   "p_btts": 0.483,
+   "xg_home": 1.52,
+   "xg_away": 0.96,
+   "likely_score": "1-0",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 4.7,
+     "corners_against": 4.7,
+     "shots_on_target_for": 4.8,
+     "shots_on_target_against": 2.9,
+     "yellow_cards_for": 2.7,
+     "yellow_cards_against": 1.2
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 5.0,
+     "corners_against": 6.5,
+     "shots_on_target_for": 4.4,
+     "shots_on_target_against": 4.6,
+     "yellow_cards_for": 1.9,
+     "yellow_cards_against": 1.9
+    },
+    "liga": {
+     "partidos": 760,
+     "corners_total": 9.9,
+     "shots_on_target_total": 8.6,
+     "yellow_cards_total": 3.8
+    }
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Arsenal",
+   "away": "Bournemouth",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.642,
+   "p_draw": 0.207,
+   "p_away": 0.15,
+   "p_over25": 0.622,
+   "p_btts": 0.549,
+   "xg_home": 2.26,
+   "xg_away": 0.95,
+   "likely_score": "2-0",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 5.2,
+     "corners_against": 4.6,
+     "shots_on_target_for": 4.5,
+     "shots_on_target_against": 3.3,
+     "yellow_cards_for": 2.0,
+     "yellow_cards_against": 2.9
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 5.2,
+     "corners_against": 3.4,
+     "shots_on_target_for": 5.0,
+     "shots_on_target_against": 2.8,
+     "yellow_cards_for": 2.2,
+     "yellow_cards_against": 2.1
+    },
+    "liga": {
+     "partidos": 760,
+     "corners_total": 9.9,
+     "shots_on_target_total": 8.6,
+     "yellow_cards_total": 3.8
+    }
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "home": "Hull",
+   "away": "Tottenham",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.315,
+   "p_draw": 0.247,
+   "p_away": 0.439,
+   "p_over25": 0.495,
+   "p_btts": 0.53,
+   "xg_home": 1.14,
+   "xg_away": 1.52,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 4.9,
+     "corners_against": 6.0,
+     "shots_on_target_for": 3.6,
+     "shots_on_target_against": 6.1,
+     "yellow_cards_for": 2.5,
+     "yellow_cards_against": 1.6
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 6.9,
+     "corners_against": 3.0,
+     "shots_on_target_for": 5.0,
+     "shots_on_target_against": 3.0,
+     "yellow_cards_for": 2.0,
+     "yellow_cards_against": 2.1
+    },
+    "liga": {
+     "partidos": 760,
+     "corners_total": 9.9,
+     "shots_on_target_total": 8.6,
+     "yellow_cards_total": 3.8
+    }
+   }
+  }
+ ],
  "champion_probs": null,
  "history": {
   "matches": [
