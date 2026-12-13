@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T05:55:38+00:00",
+ "generated_at": "2026-12-13T04:27:28+00:00",
  "model": "poisson-elo-calibrado",
  "league": "LaLiga",
  "training_matches": 5077,
@@ -7,48 +7,6 @@
  "model_brier": 0.2118,
  "model_brier_baseline": 0.2482,
  "matches": [
-  {
-   "date": "2026-12-11",
-   "home": "Elche",
-   "away": "Sevilla",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.287,
-   "p_draw": 0.309,
-   "p_away": 0.404,
-   "p_over25": 0.448,
-   "p_btts": 0.496,
-   "xg_home": 1.09,
-   "xg_away": 1.38,
-   "likely_score": "1-1",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 5.0,
-     "corners_against": 4.0,
-     "shots_on_target_for": 3.6,
-     "shots_on_target_against": 4.2,
-     "yellow_cards_for": 2.6,
-     "yellow_cards_against": 2.2
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 3.8,
-     "corners_against": 3.1,
-     "shots_on_target_for": 5.5,
-     "shots_on_target_against": 4.8,
-     "yellow_cards_for": 2.9,
-     "yellow_cards_against": 2.0
-    },
-    "liga": {
-     "partidos": 762,
-     "corners_total": 9.7,
-     "shots_on_target_total": 8.7,
-     "yellow_cards_total": 4.4
-    }
-   }
-  },
   {
    "date": "2026-12-12",
    "home": "Betis",

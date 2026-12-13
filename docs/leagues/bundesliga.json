@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T05:58:27+00:00",
+ "generated_at": "2026-12-13T04:28:43+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Bundesliga",
  "training_matches": 4074,
@@ -7,48 +7,6 @@
  "model_brier": 0.2132,
  "model_brier_baseline": 0.2433,
  "matches": [
-  {
-   "date": "2026-12-11",
-   "home": "Hamburg",
-   "away": "Schalke 04",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.423,
-   "p_draw": 0.294,
-   "p_away": 0.283,
-   "p_over25": 0.441,
-   "p_btts": 0.492,
-   "xg_home": 1.34,
-   "xg_away": 1.1,
-   "likely_score": "1-1",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 4.8,
-     "corners_against": 5.1,
-     "shots_on_target_for": 4.2,
-     "shots_on_target_against": 5.3,
-     "yellow_cards_for": 2.0,
-     "yellow_cards_against": 1.6
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 3.6,
-     "corners_against": 4.6,
-     "shots_on_target_for": 3.6,
-     "shots_on_target_against": 5.8,
-     "yellow_cards_for": 1.5,
-     "yellow_cards_against": 1.2
-    },
-    "liga": {
-     "partidos": 612,
-     "corners_total": 9.8,
-     "shots_on_target_total": 9.5,
-     "yellow_cards_total": 3.7
-    }
-   }
-  },
   {
    "date": "2026-12-12",
    "home": "M'gladbach",

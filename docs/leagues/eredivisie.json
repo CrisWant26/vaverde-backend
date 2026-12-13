@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T05:55:11+00:00",
+ "generated_at": "2026-12-13T04:27:09+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Eredivisie",
- "training_matches": 3732,
+ "training_matches": 4038,
  "last_result_date": "2026-12-06",
- "model_brier": 0.2097,
- "model_brier_baseline": 0.2435,
+ "model_brier": 0.2096,
+ "model_brier_baseline": 0.245,
  "matches": [
   {
    "date": "2026-12-12",
@@ -13,13 +13,13 @@
    "away": "Excelsior",
    "city": "",
    "neutral": false,
-   "p_home": 0.468,
+   "p_home": 0.475,
    "p_draw": 0.268,
-   "p_away": 0.264,
-   "p_over25": 0.573,
-   "p_btts": 0.586,
-   "xg_home": 1.74,
-   "xg_away": 1.24,
+   "p_away": 0.258,
+   "p_over25": 0.571,
+   "p_btts": 0.584,
+   "xg_home": 1.75,
+   "xg_away": 1.23,
    "likely_score": "1-1",
    "trends": {
     "n_partidos": 10,
@@ -42,10 +42,10 @@
      "yellow_cards_against": 0.8
     },
     "liga": {
-     "partidos": 440,
-     "corners_total": 10.4,
-     "shots_on_target_total": 10.4,
-     "yellow_cards_total": 3.2
+     "partidos": 620,
+     "corners_total": 10.3,
+     "shots_on_target_total": 10.1,
+     "yellow_cards_total": 3.1
     }
    }
   },
@@ -55,13 +55,13 @@
    "away": "Go Ahead Eagles",
    "city": "",
    "neutral": false,
-   "p_home": 0.563,
-   "p_draw": 0.244,
-   "p_away": 0.193,
-   "p_over25": 0.603,
-   "p_btts": 0.575,
-   "xg_home": 2.04,
-   "xg_away": 1.08,
+   "p_home": 0.557,
+   "p_draw": 0.245,
+   "p_away": 0.198,
+   "p_over25": 0.609,
+   "p_btts": 0.584,
+   "xg_home": 2.03,
+   "xg_away": 1.12,
    "likely_score": "2-1",
    "trends": {
     "n_partidos": 10,
@@ -84,10 +84,10 @@
      "yellow_cards_against": 1.1
     },
     "liga": {
-     "partidos": 440,
-     "corners_total": 10.4,
-     "shots_on_target_total": 10.4,
-     "yellow_cards_total": 3.2
+     "partidos": 620,
+     "corners_total": 10.3,
+     "shots_on_target_total": 10.1,
+     "yellow_cards_total": 3.1
     }
    }
   },
@@ -97,13 +97,13 @@
    "away": "For Sittard",
    "city": "",
    "neutral": false,
-   "p_home": 0.53,
+   "p_home": 0.537,
    "p_draw": 0.25,
-   "p_away": 0.22,
-   "p_over25": 0.614,
-   "p_btts": 0.599,
-   "xg_home": 1.99,
-   "xg_away": 1.18,
+   "p_away": 0.213,
+   "p_over25": 0.605,
+   "p_btts": 0.591,
+   "xg_home": 1.97,
+   "xg_away": 1.16,
    "likely_score": "1-1",
    "trends": {
     "n_partidos": 10,
@@ -126,10 +126,10 @@
      "yellow_cards_against": 1.6
     },
     "liga": {
-     "partidos": 440,
-     "corners_total": 10.4,
-     "shots_on_target_total": 10.4,
-     "yellow_cards_total": 3.2
+     "partidos": 620,
+     "corners_total": 10.3,
+     "shots_on_target_total": 10.1,
+     "yellow_cards_total": 3.1
     }
    }
   },
@@ -139,13 +139,13 @@
    "away": "Cambuur",
    "city": "",
    "neutral": false,
-   "p_home": 0.821,
-   "p_draw": 0.128,
-   "p_away": 0.051,
-   "p_over25": 0.749,
-   "p_btts": 0.492,
-   "xg_home": 3.2,
-   "xg_away": 0.72,
+   "p_home": 0.822,
+   "p_draw": 0.13,
+   "p_away": 0.048,
+   "p_over25": 0.747,
+   "p_btts": 0.488,
+   "xg_home": 3.19,
+   "xg_away": 0.71,
    "likely_score": "3-0",
    "trends": {
     "n_partidos": 10,
@@ -168,10 +168,10 @@
      "yellow_cards_against": 2.0
     },
     "liga": {
-     "partidos": 440,
-     "corners_total": 10.4,
-     "shots_on_target_total": 10.4,
-     "yellow_cards_total": 3.2
+     "partidos": 620,
+     "corners_total": 10.3,
+     "shots_on_target_total": 10.1,
+     "yellow_cards_total": 3.1
     }
    }
   },
@@ -181,13 +181,13 @@
    "away": "Nijmegen",
    "city": "",
    "neutral": false,
-   "p_home": 0.541,
-   "p_draw": 0.245,
-   "p_away": 0.214,
-   "p_over25": 0.628,
-   "p_btts": 0.606,
-   "xg_home": 2.05,
-   "xg_away": 1.19,
+   "p_home": 0.543,
+   "p_draw": 0.247,
+   "p_away": 0.21,
+   "p_over25": 0.616,
+   "p_btts": 0.597,
+   "xg_home": 2.01,
+   "xg_away": 1.17,
    "likely_score": "2-1",
    "trends": {
     "n_partidos": 10,
@@ -210,10 +210,10 @@
      "yellow_cards_against": 2.3
     },
     "liga": {
-     "partidos": 440,
-     "corners_total": 10.4,
-     "shots_on_target_total": 10.4,
-     "yellow_cards_total": 3.2
+     "partidos": 620,
+     "corners_total": 10.3,
+     "shots_on_target_total": 10.1,
+     "yellow_cards_total": 3.1
     }
    }
   },
@@ -223,13 +223,13 @@
    "away": "Den Haag",
    "city": "",
    "neutral": false,
-   "p_home": 0.443,
-   "p_draw": 0.279,
-   "p_away": 0.278,
-   "p_over25": 0.533,
-   "p_btts": 0.561,
-   "xg_home": 1.59,
-   "xg_away": 1.22,
+   "p_home": 0.418,
+   "p_draw": 0.285,
+   "p_away": 0.298,
+   "p_over25": 0.523,
+   "p_btts": 0.557,
+   "xg_home": 1.52,
+   "xg_away": 1.25,
    "likely_score": "1-1",
    "trends": {
     "n_partidos": 10,
@@ -252,10 +252,10 @@
      "yellow_cards_against": 2.4
     },
     "liga": {
-     "partidos": 440,
-     "corners_total": 10.4,
-     "shots_on_target_total": 10.4,
-     "yellow_cards_total": 3.2
+     "partidos": 620,
+     "corners_total": 10.3,
+     "shots_on_target_total": 10.1,
+     "yellow_cards_total": 3.1
     }
    }
   },
@@ -265,13 +265,13 @@
    "away": "Feyenoord",
    "city": "",
    "neutral": false,
-   "p_home": 0.241,
+   "p_home": 0.249,
    "p_draw": 0.266,
-   "p_away": 0.493,
-   "p_over25": 0.543,
-   "p_btts": 0.546,
-   "xg_home": 1.07,
-   "xg_away": 1.78,
+   "p_away": 0.485,
+   "p_over25": 0.541,
+   "p_btts": 0.55,
+   "xg_home": 1.1,
+   "xg_away": 1.74,
    "likely_score": "1-1",
    "trends": {
     "n_partidos": 10,
@@ -294,10 +294,10 @@
      "yellow_cards_against": 1.6
     },
     "liga": {
-     "partidos": 440,
-     "corners_total": 10.4,
-     "shots_on_target_total": 10.4,
-     "yellow_cards_total": 3.2
+     "partidos": 620,
+     "corners_total": 10.3,
+     "shots_on_target_total": 10.1,
+     "yellow_cards_total": 3.1
     }
    }
   },
@@ -307,13 +307,13 @@
    "away": "Telstar",
    "city": "",
    "neutral": false,
-   "p_home": 0.827,
-   "p_draw": 0.123,
-   "p_away": 0.051,
-   "p_over25": 0.779,
-   "p_btts": 0.52,
-   "xg_home": 3.35,
-   "xg_away": 0.77,
+   "p_home": 0.829,
+   "p_draw": 0.122,
+   "p_away": 0.049,
+   "p_over25": 0.785,
+   "p_btts": 0.531,
+   "xg_home": 3.37,
+   "xg_away": 0.8,
    "likely_score": "3-0",
    "trends": {
     "n_partidos": 10,
@@ -336,10 +336,10 @@
      "yellow_cards_against": 1.7
     },
     "liga": {
-     "partidos": 440,
-     "corners_total": 10.4,
-     "shots_on_target_total": 10.4,
-     "yellow_cards_total": 3.2
+     "partidos": 620,
+     "corners_total": 10.3,
+     "shots_on_target_total": 10.1,
+     "yellow_cards_total": 3.1
     }
    }
   }
