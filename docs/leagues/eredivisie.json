@@ -1,12 +1,391 @@
 {
- "generated_at": "2026-12-17T17:56:22+00:00",
+ "generated_at": "2026-12-18T17:44:10+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Eredivisie",
  "training_matches": 4046,
  "last_result_date": "2026-12-13",
  "model_brier": 0.2092,
  "model_brier_baseline": 0.2454,
- "matches": [],
+ "matches": [
+  {
+   "date": "2026-12-18",
+   "home": "Telstar",
+   "away": "Willem II",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.544,
+   "p_draw": 0.256,
+   "p_away": 0.2,
+   "p_over25": 0.572,
+   "p_btts": 0.558,
+   "xg_home": 1.92,
+   "xg_away": 1.06,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 4.5,
+     "corners_against": 6.1,
+     "shots_on_target_for": 4.5,
+     "shots_on_target_against": 6.5,
+     "yellow_cards_for": 1.2,
+     "yellow_cards_against": 1.7
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 3.1,
+     "corners_against": 5.9,
+     "shots_on_target_for": 2.8,
+     "shots_on_target_against": 6.4,
+     "yellow_cards_for": 2.0,
+     "yellow_cards_against": 1.1
+    },
+    "liga": {
+     "partidos": 619,
+     "corners_total": 10.2,
+     "shots_on_target_total": 10.1,
+     "yellow_cards_total": 3.1
+    }
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Utrecht",
+   "away": "Heerenveen",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.406,
+   "p_draw": 0.263,
+   "p_away": 0.331,
+   "p_over25": 0.607,
+   "p_btts": 0.626,
+   "xg_home": 1.65,
+   "xg_away": 1.49,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 5.1,
+     "corners_against": 4.5,
+     "shots_on_target_for": 5.2,
+     "shots_on_target_against": 6.8,
+     "yellow_cards_for": 2.2,
+     "yellow_cards_against": 1.6
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 5.0,
+     "corners_against": 4.6,
+     "shots_on_target_for": 6.2,
+     "shots_on_target_against": 3.3,
+     "yellow_cards_for": 1.1,
+     "yellow_cards_against": 1.5
+    },
+    "liga": {
+     "partidos": 619,
+     "corners_total": 10.2,
+     "shots_on_target_total": 10.1,
+     "yellow_cards_total": 3.1
+    }
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "home": "For Sittard",
+   "away": "Sparta Rotterdam",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.439,
+   "p_draw": 0.28,
+   "p_away": 0.28,
+   "p_over25": 0.534,
+   "p_btts": 0.562,
+   "xg_home": 1.59,
+   "xg_away": 1.22,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 3.2,
+     "corners_against": 7.5,
+     "shots_on_target_for": 3.1,
+     "shots_on_target_against": 5.9,
+     "yellow_cards_for": 1.9,
+     "yellow_cards_against": 1.3
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 4.8,
+     "corners_against": 5.1,
+     "shots_on_target_for": 4.7,
+     "shots_on_target_against": 6.8,
+     "yellow_cards_for": 2.4,
+     "yellow_cards_against": 1.2
+    },
+    "liga": {
+     "partidos": 619,
+     "corners_total": 10.2,
+     "shots_on_target_total": 10.1,
+     "yellow_cards_total": 3.1
+    }
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Excelsior",
+   "away": "AZ Alkmaar",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.27,
+   "p_draw": 0.251,
+   "p_away": 0.48,
+   "p_over25": 0.61,
+   "p_btts": 0.611,
+   "xg_home": 1.28,
+   "xg_away": 1.87,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 4.2,
+     "corners_against": 5.0,
+     "shots_on_target_for": 3.4,
+     "shots_on_target_against": 6.1,
+     "yellow_cards_for": 1.2,
+     "yellow_cards_against": 0.7
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 6.0,
+     "corners_against": 4.0,
+     "shots_on_target_for": 5.3,
+     "shots_on_target_against": 3.4,
+     "yellow_cards_for": 2.2,
+     "yellow_cards_against": 2.8
+    },
+    "liga": {
+     "partidos": 619,
+     "corners_total": 10.2,
+     "shots_on_target_total": 10.1,
+     "yellow_cards_total": 3.1
+    }
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "home": "PSV Eindhoven",
+   "away": "Zwolle",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.832,
+   "p_draw": 0.122,
+   "p_away": 0.046,
+   "p_over25": 0.767,
+   "p_btts": 0.503,
+   "xg_home": 3.3,
+   "xg_away": 0.74,
+   "likely_score": "3-0",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 5.0,
+     "corners_against": 4.3,
+     "shots_on_target_for": 5.7,
+     "shots_on_target_against": 5.5,
+     "yellow_cards_for": 2.1,
+     "yellow_cards_against": 2.4
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 5.2,
+     "corners_against": 6.1,
+     "shots_on_target_for": 4.4,
+     "shots_on_target_against": 5.6,
+     "yellow_cards_for": 1.5,
+     "yellow_cards_against": 1.6
+    },
+    "liga": {
+     "partidos": 619,
+     "corners_total": 10.2,
+     "shots_on_target_total": 10.1,
+     "yellow_cards_total": 3.1
+    }
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Go Ahead Eagles",
+   "away": "Ajax",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.173,
+   "p_draw": 0.221,
+   "p_away": 0.607,
+   "p_over25": 0.613,
+   "p_btts": 0.55,
+   "xg_home": 0.96,
+   "xg_away": 2.2,
+   "likely_score": "0-2",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 6.0,
+     "corners_against": 4.7,
+     "shots_on_target_for": 5.6,
+     "shots_on_target_against": 5.4,
+     "yellow_cards_for": 1.1,
+     "yellow_cards_against": 1.3
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 4.7,
+     "corners_against": 5.1,
+     "shots_on_target_for": 6.4,
+     "shots_on_target_against": 3.9,
+     "yellow_cards_for": 1.9,
+     "yellow_cards_against": 1.4
+    },
+    "liga": {
+     "partidos": 619,
+     "corners_total": 10.2,
+     "shots_on_target_total": 10.1,
+     "yellow_cards_total": 3.1
+    }
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Feyenoord",
+   "away": "Twente",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.499,
+   "p_draw": 0.26,
+   "p_away": 0.242,
+   "p_over25": 0.589,
+   "p_btts": 0.592,
+   "xg_home": 1.84,
+   "xg_away": 1.21,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 6.4,
+     "corners_against": 3.6,
+     "shots_on_target_for": 6.9,
+     "shots_on_target_against": 5.6,
+     "yellow_cards_for": 1.4,
+     "yellow_cards_against": 1.7
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 6.7,
+     "corners_against": 3.2,
+     "shots_on_target_for": 7.1,
+     "shots_on_target_against": 3.5,
+     "yellow_cards_for": 1.5,
+     "yellow_cards_against": 2.7
+    },
+    "liga": {
+     "partidos": 619,
+     "corners_total": 10.2,
+     "shots_on_target_total": 10.1,
+     "yellow_cards_total": 3.1
+    }
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Cambuur",
+   "away": "Groningen",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.334,
+   "p_draw": 0.282,
+   "p_away": 0.383,
+   "p_over25": 0.529,
+   "p_btts": 0.565,
+   "xg_home": 1.32,
+   "xg_away": 1.47,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 4.3,
+     "corners_against": 4.9,
+     "shots_on_target_for": 5.6,
+     "shots_on_target_against": 5.4,
+     "yellow_cards_for": 2.2,
+     "yellow_cards_against": 1.9
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 3.9,
+     "corners_against": 5.4,
+     "shots_on_target_for": 7.3,
+     "shots_on_target_against": 5.6,
+     "yellow_cards_for": 1.5,
+     "yellow_cards_against": 1.8
+    },
+    "liga": {
+     "partidos": 619,
+     "corners_total": 10.2,
+     "shots_on_target_total": 10.1,
+     "yellow_cards_total": 3.1
+    }
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Nijmegen",
+   "away": "Den Haag",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.632,
+   "p_draw": 0.224,
+   "p_away": 0.144,
+   "p_over25": 0.619,
+   "p_btts": 0.55,
+   "xg_home": 2.24,
+   "xg_away": 0.96,
+   "likely_score": "2-0",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 7.1,
+     "corners_against": 3.5,
+     "shots_on_target_for": 5.4,
+     "shots_on_target_against": 3.9,
+     "yellow_cards_for": 2.0,
+     "yellow_cards_against": 2.3
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 3.8,
+     "corners_against": 5.6,
+     "shots_on_target_for": 4.8,
+     "shots_on_target_against": 5.4,
+     "yellow_cards_for": 2.0,
+     "yellow_cards_against": 2.2
+    },
+    "liga": {
+     "partidos": 619,
+     "corners_total": 10.2,
+     "shots_on_target_total": 10.1,
+     "yellow_cards_total": 3.1
+    }
+   }
+  }
+ ],
  "champion_probs": null,
  "history": {
   "matches": [

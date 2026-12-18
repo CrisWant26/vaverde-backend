@@ -1,1 +1,101 @@
-[]
+[
+ {
+  "date": "2026-12-18",
+  "home": "Bayern Munich",
+  "away": "Werder Bremen",
+  "p_home": 0.825,
+  "p_draw": 0.121,
+  "p_away": 0.054,
+  "likely_score": "3-0",
+  "xg_home": 3.46,
+  "xg_away": 0.78
+ },
+ {
+  "date": "2026-12-19",
+  "home": "RB Leipzig",
+  "away": "Dortmund",
+  "p_home": 0.391,
+  "p_draw": 0.264,
+  "p_away": 0.345,
+  "likely_score": "1-1",
+  "xg_home": 1.69,
+  "xg_away": 1.62
+ },
+ {
+  "date": "2026-12-19",
+  "home": "Mainz",
+  "away": "FC Koln",
+  "p_home": 0.47,
+  "p_draw": 0.278,
+  "p_away": 0.252,
+  "likely_score": "1-1",
+  "xg_home": 1.58,
+  "xg_away": 1.1
+ },
+ {
+  "date": "2026-12-19",
+  "home": "Leverkusen",
+  "away": "Ein Frankfurt",
+  "p_home": 0.579,
+  "p_draw": 0.236,
+  "p_away": 0.185,
+  "likely_score": "2-1",
+  "xg_home": 2.2,
+  "xg_away": 1.13
+ },
+ {
+  "date": "2026-12-19",
+  "home": "Elversberg",
+  "away": "Hamburg",
+  "p_home": 0.498,
+  "p_draw": 0.277,
+  "p_away": 0.225,
+  "likely_score": "1-0",
+  "xg_home": 1.59,
+  "xg_away": 0.99
+ },
+ {
+  "date": "2026-12-19",
+  "home": "Augsburg",
+  "away": "Paderborn",
+  "p_home": 0.573,
+  "p_draw": 0.25,
+  "p_away": 0.177,
+  "likely_score": "1-0",
+  "xg_home": 1.9,
+  "xg_away": 0.92
+ },
+ {
+  "date": "2026-12-20",
+  "home": "Schalke 04",
+  "away": "M'gladbach",
+  "p_home": 0.369,
+  "p_draw": 0.278,
+  "p_away": 0.353,
+  "likely_score": "1-1",
+  "xg_home": 1.39,
+  "xg_away": 1.43
+ },
+ {
+  "date": "2026-12-20",
+  "home": "Union Berlin",
+  "away": "Hoffenheim",
+  "p_home": 0.349,
+  "p_draw": 0.271,
+  "p_away": 0.379,
+  "likely_score": "1-1",
+  "xg_home": 1.42,
+  "xg_away": 1.57
+ },
+ {
+  "date": "2026-12-20",
+  "home": "Freiburg",
+  "away": "Stuttgart",
+  "p_home": 0.44,
+  "p_draw": 0.271,
+  "p_away": 0.289,
+  "likely_score": "1-1",
+  "xg_home": 1.67,
+  "xg_away": 1.34
+ }
+]

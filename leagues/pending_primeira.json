@@ -20,5 +20,82 @@
   "likely_score": "1-1",
   "xg_home": 1.47,
   "xg_away": 1.06
+ },
+ {
+  "date": "2026-12-19",
+  "home": "Arouca",
+  "away": "Casa Pia",
+  "p_home": 0.468,
+  "p_draw": 0.3,
+  "p_away": 0.232,
+  "likely_score": "1-0",
+  "xg_home": 1.4,
+  "xg_away": 0.94
+ },
+ {
+  "date": "2026-12-19",
+  "home": "Alverca",
+  "away": "Gil Vicente",
+  "p_home": 0.407,
+  "p_draw": 0.305,
+  "p_away": 0.288,
+  "likely_score": "1-1",
+  "xg_home": 1.31,
+  "xg_away": 1.07
+ },
+ {
+  "date": "2026-12-20",
+  "home": "Santa Clara",
+  "away": "Guimaraes",
+  "p_home": 0.379,
+  "p_draw": 0.316,
+  "p_away": 0.305,
+  "likely_score": "1-1",
+  "xg_home": 1.21,
+  "xg_away": 1.08
+ },
+ {
+  "date": "2026-12-20",
+  "home": "Estrela",
+  "away": "Maritimo",
+  "p_home": 0.408,
+  "p_draw": 0.301,
+  "p_away": 0.291,
+  "likely_score": "1-1",
+  "xg_home": 1.32,
+  "xg_away": 1.09
+ },
+ {
+  "date": "2026-12-20",
+  "home": "Nacional",
+  "away": "Moreirense",
+  "p_home": 0.377,
+  "p_draw": 0.301,
+  "p_away": 0.322,
+  "likely_score": "1-1",
+  "xg_home": 1.27,
+  "xg_away": 1.15
+ },
+ {
+  "date": "2026-12-21",
+  "home": "Rio Ave",
+  "away": "Benfica",
+  "p_home": 0.108,
+  "p_draw": 0.161,
+  "p_away": 0.731,
+  "likely_score": "0-2",
+  "xg_home": 0.69,
+  "xg_away": 2.18
+ },
+ {
+  "date": "2026-12-21",
+  "home": "Famalicao",
+  "away": "Porto",
+  "p_home": 0.154,
+  "p_draw": 0.217,
+  "p_away": 0.629,
+  "likely_score": "0-1",
+  "xg_home": 0.77,
+  "xg_away": 1.83
  }
 ]
