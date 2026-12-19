@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:45:07+00:00",
+ "generated_at": "2026-12-19T17:06:43+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Serie A",
  "training_matches": 5090,
@@ -7,90 +7,6 @@
  "model_brier": 0.2106,
  "model_brier_baseline": 0.24,
  "matches": [
-  {
-   "date": "2026-12-18",
-   "home": "Lecce",
-   "away": "Inter",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.115,
-   "p_draw": 0.19,
-   "p_away": 0.695,
-   "p_over25": 0.532,
-   "p_btts": 0.434,
-   "xg_home": 0.68,
-   "xg_away": 2.13,
-   "likely_score": "0-2",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 5.4,
-     "corners_against": 5.1,
-     "shots_on_target_for": 5.0,
-     "shots_on_target_against": 3.9,
-     "yellow_cards_for": 2.1,
-     "yellow_cards_against": 1.2
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 6.2,
-     "corners_against": 3.5,
-     "shots_on_target_for": 6.7,
-     "shots_on_target_against": 4.4,
-     "yellow_cards_for": 1.2,
-     "yellow_cards_against": 1.6
-    },
-    "liga": {
-     "partidos": 761,
-     "corners_total": 9.2,
-     "shots_on_target_total": 8.4,
-     "yellow_cards_total": 3.6
-    }
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "home": "Frosinone",
-   "away": "Lazio",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.213,
-   "p_draw": 0.249,
-   "p_away": 0.538,
-   "p_over25": 0.605,
-   "p_btts": 0.591,
-   "xg_home": 1.16,
-   "xg_away": 1.96,
-   "likely_score": "1-1",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 7.8,
-     "corners_against": 5.1,
-     "shots_on_target_for": 8.0,
-     "shots_on_target_against": 6.4,
-     "yellow_cards_for": 1.7,
-     "yellow_cards_against": 1.8
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 5.8,
-     "corners_against": 4.6,
-     "shots_on_target_for": 5.0,
-     "shots_on_target_against": 4.1,
-     "yellow_cards_for": 1.5,
-     "yellow_cards_against": 2.3
-    },
-    "liga": {
-     "partidos": 761,
-     "corners_total": 9.2,
-     "shots_on_target_total": 8.4,
-     "yellow_cards_total": 3.6
-    }
-   }
-  },
   {
    "date": "2026-12-19",
    "home": "Roma",

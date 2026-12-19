@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:45:43+00:00",
+ "generated_at": "2026-12-19T17:07:22+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Bundesliga",
  "training_matches": 4082,
@@ -7,48 +7,6 @@
  "model_brier": 0.2136,
  "model_brier_baseline": 0.2435,
  "matches": [
-  {
-   "date": "2026-12-18",
-   "home": "Bayern Munich",
-   "away": "Werder Bremen",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.825,
-   "p_draw": 0.121,
-   "p_away": 0.054,
-   "p_over25": 0.795,
-   "p_btts": 0.523,
-   "xg_home": 3.46,
-   "xg_away": 0.78,
-   "likely_score": "3-0",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 6.7,
-     "corners_against": 3.6,
-     "shots_on_target_for": 7.6,
-     "shots_on_target_against": 4.4,
-     "yellow_cards_for": 0.9,
-     "yellow_cards_against": 2.2
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 4.0,
-     "corners_against": 5.9,
-     "shots_on_target_for": 6.5,
-     "shots_on_target_against": 4.9,
-     "yellow_cards_for": 2.1,
-     "yellow_cards_against": 1.7
-    },
-    "liga": {
-     "partidos": 612,
-     "corners_total": 9.9,
-     "shots_on_target_total": 9.6,
-     "yellow_cards_total": 3.8
-    }
-   }
-  },
   {
    "date": "2026-12-19",
    "home": "RB Leipzig",

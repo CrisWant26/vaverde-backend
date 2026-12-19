@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:44:10+00:00",
+ "generated_at": "2026-12-19T17:05:46+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Eredivisie",
  "training_matches": 4046,
@@ -7,48 +7,6 @@
  "model_brier": 0.2092,
  "model_brier_baseline": 0.2454,
  "matches": [
-  {
-   "date": "2026-12-18",
-   "home": "Telstar",
-   "away": "Willem II",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.544,
-   "p_draw": 0.256,
-   "p_away": 0.2,
-   "p_over25": 0.572,
-   "p_btts": 0.558,
-   "xg_home": 1.92,
-   "xg_away": 1.06,
-   "likely_score": "1-1",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 4.5,
-     "corners_against": 6.1,
-     "shots_on_target_for": 4.5,
-     "shots_on_target_against": 6.5,
-     "yellow_cards_for": 1.2,
-     "yellow_cards_against": 1.7
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 3.1,
-     "corners_against": 5.9,
-     "shots_on_target_for": 2.8,
-     "shots_on_target_against": 6.4,
-     "yellow_cards_for": 2.0,
-     "yellow_cards_against": 1.1
-    },
-    "liga": {
-     "partidos": 619,
-     "corners_total": 10.2,
-     "shots_on_target_total": 10.1,
-     "yellow_cards_total": 3.1
-    }
-   }
-  },
   {
    "date": "2026-12-19",
    "home": "Utrecht",
