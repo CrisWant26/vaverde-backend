@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:06:43+00:00",
+ "generated_at": "2026-12-20T17:23:25+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Serie A",
  "training_matches": 5090,
@@ -8,138 +8,12 @@
  "model_brier_baseline": 0.24,
  "matches": [
   {
-   "date": "2026-12-19",
-   "home": "Roma",
-   "away": "Juventus",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.43,
-   "p_draw": 0.304,
-   "p_away": 0.266,
-   "p_over25": 0.433,
-   "p_btts": 0.483,
-   "xg_home": 1.36,
-   "xg_away": 1.05,
-   "likely_score": "1-1",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 7.5,
-     "corners_against": 3.9,
-     "shots_on_target_for": 6.0,
-     "shots_on_target_against": 4.8,
-     "yellow_cards_for": 2.6,
-     "yellow_cards_against": 1.7
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 7.2,
-     "corners_against": 4.3,
-     "shots_on_target_for": 4.6,
-     "shots_on_target_against": 2.9,
-     "yellow_cards_for": 0.9,
-     "yellow_cards_against": 1.5
-    },
-    "liga": {
-     "partidos": 761,
-     "corners_total": 9.2,
-     "shots_on_target_total": 8.4,
-     "yellow_cards_total": 3.6
-    }
-   }
-  },
-  {
-   "date": "2026-12-19",
-   "home": "Milan",
-   "away": "Como",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.364,
-   "p_draw": 0.305,
-   "p_away": 0.33,
-   "p_over25": 0.449,
-   "p_btts": 0.503,
-   "xg_home": 1.25,
-   "xg_away": 1.22,
-   "likely_score": "1-1",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 4.1,
-     "corners_against": 4.1,
-     "shots_on_target_for": 5.1,
-     "shots_on_target_against": 4.5,
-     "yellow_cards_for": 1.7,
-     "yellow_cards_against": 1.8
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 5.9,
-     "corners_against": 3.7,
-     "shots_on_target_for": 5.0,
-     "shots_on_target_against": 2.8,
-     "yellow_cards_for": 1.1,
-     "yellow_cards_against": 1.5
-    },
-    "liga": {
-     "partidos": 761,
-     "corners_total": 9.2,
-     "shots_on_target_total": 8.4,
-     "yellow_cards_total": 3.6
-    }
-   }
-  },
-  {
-   "date": "2026-12-19",
-   "home": "Sassuolo",
-   "away": "Parma",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.436,
-   "p_draw": 0.287,
-   "p_away": 0.277,
-   "p_over25": 0.549,
-   "p_btts": 0.574,
-   "xg_home": 1.63,
-   "xg_away": 1.25,
-   "likely_score": "1-1",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 3.2,
-     "corners_against": 5.8,
-     "shots_on_target_for": 2.7,
-     "shots_on_target_against": 6.9,
-     "yellow_cards_for": 1.7,
-     "yellow_cards_against": 2.2
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 3.0,
-     "corners_against": 7.4,
-     "shots_on_target_for": 3.3,
-     "shots_on_target_against": 6.1,
-     "yellow_cards_for": 1.6,
-     "yellow_cards_against": 1.0
-    },
-    "liga": {
-     "partidos": 761,
-     "corners_total": 9.2,
-     "shots_on_target_total": 8.4,
-     "yellow_cards_total": 3.6
-    }
-   }
-  },
-  {
    "date": "2026-12-20",
    "home": "Atalanta",
    "away": "Napoli",
    "city": "",
    "neutral": false,
-   "p_home": 0.354,
+   "p_home": 0.355,
    "p_draw": 0.291,
    "p_away": 0.354,
    "p_over25": 0.548,

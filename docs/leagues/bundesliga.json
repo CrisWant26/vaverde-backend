@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:07:22+00:00",
+ "generated_at": "2026-12-20T17:24:23+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Bundesliga",
  "training_matches": 4082,
@@ -7,216 +7,6 @@
  "model_brier": 0.2136,
  "model_brier_baseline": 0.2435,
  "matches": [
-  {
-   "date": "2026-12-19",
-   "home": "RB Leipzig",
-   "away": "Dortmund",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.391,
-   "p_draw": 0.264,
-   "p_away": 0.345,
-   "p_over25": 0.642,
-   "p_btts": 0.654,
-   "xg_home": 1.69,
-   "xg_away": 1.62,
-   "likely_score": "1-1",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 5.6,
-     "corners_against": 5.5,
-     "shots_on_target_for": 7.0,
-     "shots_on_target_against": 6.9,
-     "yellow_cards_for": 1.2,
-     "yellow_cards_against": 1.8
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 6.0,
-     "corners_against": 4.8,
-     "shots_on_target_for": 4.8,
-     "shots_on_target_against": 4.2,
-     "yellow_cards_for": 1.8,
-     "yellow_cards_against": 2.0
-    },
-    "liga": {
-     "partidos": 612,
-     "corners_total": 9.9,
-     "shots_on_target_total": 9.6,
-     "yellow_cards_total": 3.8
-    }
-   }
-  },
-  {
-   "date": "2026-12-19",
-   "home": "Mainz",
-   "away": "FC Koln",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.47,
-   "p_draw": 0.278,
-   "p_away": 0.252,
-   "p_over25": 0.503,
-   "p_btts": 0.531,
-   "xg_home": 1.58,
-   "xg_away": 1.1,
-   "likely_score": "1-1",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 5.1,
-     "corners_against": 5.1,
-     "shots_on_target_for": 5.3,
-     "shots_on_target_against": 6.8,
-     "yellow_cards_for": 3.1,
-     "yellow_cards_against": 1.2
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 3.9,
-     "corners_against": 6.4,
-     "shots_on_target_for": 5.0,
-     "shots_on_target_against": 5.4,
-     "yellow_cards_for": 2.4,
-     "yellow_cards_against": 2.3
-    },
-    "liga": {
-     "partidos": 612,
-     "corners_total": 9.9,
-     "shots_on_target_total": 9.6,
-     "yellow_cards_total": 3.8
-    }
-   }
-  },
-  {
-   "date": "2026-12-19",
-   "home": "Leverkusen",
-   "away": "Ein Frankfurt",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.579,
-   "p_draw": 0.236,
-   "p_away": 0.185,
-   "p_over25": 0.646,
-   "p_btts": 0.602,
-   "xg_home": 2.2,
-   "xg_away": 1.13,
-   "likely_score": "2-1",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 7.0,
-     "corners_against": 3.3,
-     "shots_on_target_for": 6.7,
-     "shots_on_target_against": 4.2,
-     "yellow_cards_for": 2.2,
-     "yellow_cards_against": 2.7
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 7.1,
-     "corners_against": 4.6,
-     "shots_on_target_for": 5.9,
-     "shots_on_target_against": 4.8,
-     "yellow_cards_for": 2.1,
-     "yellow_cards_against": 2.3
-    },
-    "liga": {
-     "partidos": 612,
-     "corners_total": 9.9,
-     "shots_on_target_total": 9.6,
-     "yellow_cards_total": 3.8
-    }
-   }
-  },
-  {
-   "date": "2026-12-19",
-   "home": "Elversberg",
-   "away": "Hamburg",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.498,
-   "p_draw": 0.277,
-   "p_away": 0.225,
-   "p_over25": 0.477,
-   "p_btts": 0.5,
-   "xg_home": 1.59,
-   "xg_away": 0.99,
-   "likely_score": "1-0",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 5.7,
-     "corners_against": 6.1,
-     "shots_on_target_for": 5.3,
-     "shots_on_target_against": 4.4,
-     "yellow_cards_for": 1.6,
-     "yellow_cards_against": 2.1
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 4.8,
-     "corners_against": 4.5,
-     "shots_on_target_for": 4.5,
-     "shots_on_target_against": 5.0,
-     "yellow_cards_for": 2.1,
-     "yellow_cards_against": 1.7
-    },
-    "liga": {
-     "partidos": 612,
-     "corners_total": 9.9,
-     "shots_on_target_total": 9.6,
-     "yellow_cards_total": 3.8
-    }
-   }
-  },
-  {
-   "date": "2026-12-19",
-   "home": "Augsburg",
-   "away": "Paderborn",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.573,
-   "p_draw": 0.25,
-   "p_away": 0.177,
-   "p_over25": 0.536,
-   "p_btts": 0.513,
-   "xg_home": 1.9,
-   "xg_away": 0.92,
-   "likely_score": "1-0",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 5.5,
-     "corners_against": 4.0,
-     "shots_on_target_for": 6.5,
-     "shots_on_target_against": 5.7,
-     "yellow_cards_for": 1.8,
-     "yellow_cards_against": 2.0
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 4.2,
-     "corners_against": 5.4,
-     "shots_on_target_for": 5.0,
-     "shots_on_target_against": 5.9,
-     "yellow_cards_for": 0.9,
-     "yellow_cards_against": 1.5
-    },
-    "liga": {
-     "partidos": 612,
-     "corners_total": 9.9,
-     "shots_on_target_total": 9.6,
-     "yellow_cards_total": 3.8
-    }
-   }
-  },
   {
    "date": "2026-12-20",
    "home": "Schalke 04",
@@ -228,7 +18,7 @@
    "p_away": 0.353,
    "p_over25": 0.535,
    "p_btts": 0.571,
-   "xg_home": 1.39,
+   "xg_home": 1.4,
    "xg_away": 1.43,
    "likely_score": "1-1",
    "trends": {
@@ -267,7 +57,7 @@
    "neutral": false,
    "p_home": 0.349,
    "p_draw": 0.271,
-   "p_away": 0.379,
+   "p_away": 0.38,
    "p_over25": 0.575,
    "p_btts": 0.601,
    "xg_home": 1.42,
