@@ -1,1 +1,112 @@
-[]
+[
+ {
+  "date": "2026-12-26",
+  "home": "Newcastle",
+  "away": "Man City",
+  "p_home": 0.27,
+  "p_draw": 0.221,
+  "p_away": 0.509,
+  "likely_score": "1-1",
+  "xg_home": 1.12,
+  "xg_away": 1.88
+ },
+ {
+  "date": "2026-12-26",
+  "home": "Hull",
+  "away": "Liverpool",
+  "p_home": 0.264,
+  "p_draw": 0.234,
+  "p_away": 0.502,
+  "likely_score": "1-1",
+  "xg_home": 1.01,
+  "xg_away": 1.76
+ },
+ {
+  "date": "2026-12-26",
+  "home": "Tottenham",
+  "away": "Bournemouth",
+  "p_home": 0.463,
+  "p_draw": 0.237,
+  "p_away": 0.3,
+  "likely_score": "1-1",
+  "xg_home": 1.75,
+  "xg_away": 1.34
+ },
+ {
+  "date": "2026-12-26",
+  "home": "Ipswich",
+  "away": "Brentford",
+  "p_home": 0.208,
+  "p_draw": 0.183,
+  "p_away": 0.61,
+  "likely_score": "0-2",
+  "xg_home": 1.0,
+  "xg_away": 2.32
+ },
+ {
+  "date": "2026-12-26",
+  "home": "Fulham",
+  "away": "Brighton",
+  "p_home": 0.328,
+  "p_draw": 0.263,
+  "p_away": 0.409,
+  "likely_score": "1-1",
+  "xg_home": 1.15,
+  "xg_away": 1.44
+ },
+ {
+  "date": "2026-12-26",
+  "home": "Everton",
+  "away": "Sunderland",
+  "p_home": 0.474,
+  "p_draw": 0.286,
+  "p_away": 0.24,
+  "likely_score": "1-0",
+  "xg_home": 1.45,
+  "xg_away": 0.9
+ },
+ {
+  "date": "2026-12-26",
+  "home": "Aston Villa",
+  "away": "Leeds",
+  "p_home": 0.452,
+  "p_draw": 0.246,
+  "p_away": 0.301,
+  "likely_score": "1-1",
+  "xg_home": 1.65,
+  "xg_away": 1.28
+ },
+ {
+  "date": "2026-12-27",
+  "home": "Crystal Palace",
+  "away": "Arsenal",
+  "p_home": 0.215,
+  "p_draw": 0.216,
+  "p_away": 0.569,
+  "likely_score": "0-1",
+  "xg_home": 0.85,
+  "xg_away": 1.96
+ },
+ {
+  "date": "2026-12-27",
+  "home": "Man United",
+  "away": "Nott'm Forest",
+  "p_home": 0.451,
+  "p_draw": 0.263,
+  "p_away": 0.286,
+  "likely_score": "1-1",
+  "xg_home": 1.52,
+  "xg_away": 1.13
+ },
+ {
+  "date": "2026-12-27",
+  "home": "Coventry",
+  "away": "Chelsea",
+  "p_home": 0.305,
+  "p_draw": 0.249,
+  "p_away": 0.446,
+  "likely_score": "1-1",
+  "xg_home": 1.12,
+  "xg_away": 1.58
+ }
+]

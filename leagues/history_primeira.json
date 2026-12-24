@@ -2506,5 +2506,43 @@
   "p_fav": 0.629,
   "p_outcome": 0.629,
   "score_outcome": "away"
+ },
+ {
+  "date": "2026-12-22",
+  "home": "Sp Lisbon",
+  "away": "Estoril",
+  "p_home": 0.849,
+  "p_draw": 0.105,
+  "p_away": 0.046,
+  "likely_score": "2-0",
+  "xg_home": 2.72,
+  "xg_away": 0.66,
+  "real_home": 3,
+  "real_away": 1,
+  "outcome": "home",
+  "fav_hit": true,
+  "tier": "pleno",
+  "p_fav": 0.849,
+  "p_outcome": 0.849,
+  "score_outcome": "home"
+ },
+ {
+  "date": "2026-12-22",
+  "home": "Sp Braga",
+  "away": "Academico Viseu",
+  "p_home": 0.671,
+  "p_draw": 0.207,
+  "p_away": 0.122,
+  "likely_score": "2-0",
+  "xg_home": 2.0,
+  "xg_away": 0.81,
+  "real_home": 3,
+  "real_away": 2,
+  "outcome": "home",
+  "fav_hit": true,
+  "tier": "pleno",
+  "p_fav": 0.671,
+  "p_outcome": 0.671,
+  "score_outcome": "home"
  }
 ]
