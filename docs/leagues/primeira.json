@@ -1,58 +1,72 @@
 {
- "generated_at": "2026-12-30T23:06:07+00:00",
+ "generated_at": "2026-12-31T19:51:23+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Primeira Liga",
- "training_matches": 4035,
- "last_result_date": "2026-12-28",
- "model_brier": 0.1913,
- "model_brier_baseline": 0.243,
- "matches": [
-  {
-   "date": "2026-12-30",
-   "home": "Estoril",
-   "away": "Alverca",
-   "city": "",
-   "neutral": false,
-   "p_home": 0.417,
-   "p_draw": 0.285,
-   "p_away": 0.299,
-   "p_over25": 0.483,
-   "p_btts": 0.526,
-   "xg_home": 1.43,
-   "xg_away": 1.17,
-   "likely_score": "1-1",
-   "trends": {
-    "n_partidos": 10,
-    "home": {
-     "partidos": 10,
-     "corners_for": 5.1,
-     "corners_against": 4.9,
-     "shots_on_target_for": 4.5,
-     "shots_on_target_against": 5.2,
-     "yellow_cards_for": 2.4,
-     "yellow_cards_against": 1.7
-    },
-    "away": {
-     "partidos": 10,
-     "corners_for": 3.9,
-     "corners_against": 5.2,
-     "shots_on_target_for": 4.5,
-     "shots_on_target_against": 3.7,
-     "yellow_cards_for": 2.1,
-     "yellow_cards_against": 1.8
-    },
-    "liga": {
-     "partidos": 614,
-     "corners_total": 9.4,
-     "shots_on_target_total": 8.3,
-     "yellow_cards_total": 4.9
-    }
-   }
-  }
- ],
+ "training_matches": 4038,
+ "last_result_date": "2026-12-30",
+ "model_brier": 0.1912,
+ "model_brier_baseline": 0.2429,
+ "matches": [],
  "champion_probs": null,
  "history": {
   "matches": [
+   {
+    "date": "2026-12-30",
+    "home": "Estoril",
+    "away": "Alverca",
+    "p_home": 0.417,
+    "p_draw": 0.285,
+    "p_away": 0.299,
+    "likely_score": "1-1",
+    "xg_home": 1.43,
+    "xg_away": 1.17,
+    "real_home": 1,
+    "real_away": 1,
+    "outcome": "draw",
+    "fav_hit": true,
+    "tier": "fallo",
+    "p_fav": 0.417,
+    "p_outcome": 0.285,
+    "score_outcome": "draw"
+   },
+   {
+    "date": "2026-12-29",
+    "home": "Benfica",
+    "away": "Sp Lisbon",
+    "p_home": 0.505,
+    "p_draw": 0.261,
+    "p_away": 0.234,
+    "likely_score": "1-1",
+    "xg_home": 1.67,
+    "xg_away": 1.08,
+    "real_home": 3,
+    "real_away": 1,
+    "outcome": "home",
+    "fav_hit": false,
+    "tier": "pleno",
+    "p_fav": 0.505,
+    "p_outcome": 0.505,
+    "score_outcome": "draw"
+   },
+   {
+    "date": "2026-12-29",
+    "home": "Casa Pia",
+    "away": "Famalicao",
+    "p_home": 0.304,
+    "p_draw": 0.306,
+    "p_away": 0.39,
+    "likely_score": "1-1",
+    "xg_home": 1.08,
+    "xg_away": 1.26,
+    "real_home": 2,
+    "real_away": 2,
+    "outcome": "draw",
+    "fav_hit": true,
+    "tier": "parcial",
+    "p_fav": 0.39,
+    "p_outcome": 0.306,
+    "score_outcome": "draw"
+   },
    {
     "date": "2026-12-28",
     "home": "Gil Vicente",
@@ -2677,13 +2691,13 @@
    }
   ],
   "summary": {
-   "n": 138,
-   "plenos": 72,
-   "parciales": 26,
-   "fallos": 40,
-   "fav_hits": 72,
-   "fav_rate": 0.522,
-   "brier": 0.537
+   "n": 141,
+   "plenos": 73,
+   "parciales": 27,
+   "fallos": 41,
+   "fav_hits": 73,
+   "fav_rate": 0.518,
+   "brier": 0.538
   }
  }
 }
