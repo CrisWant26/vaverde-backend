@@ -1,12 +1,391 @@
 {
- "generated_at": "2026-12-31T19:53:05+00:00",
+ "generated_at": "2027-01-01T19:55:00+00:00",
  "model": "poisson-elo-calibrado",
  "league": "Ligue 1",
  "training_matches": 4729,
  "last_result_date": "2026-12-13",
  "model_brier": 0.2216,
  "model_brier_baseline": 0.2471,
- "matches": [],
+ "matches": [
+  {
+   "date": "2027-01-02",
+   "home": "Troyes",
+   "away": "Rennes",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.217,
+   "p_draw": 0.238,
+   "p_away": 0.545,
+   "p_over25": 0.515,
+   "p_btts": 0.503,
+   "xg_home": 0.92,
+   "xg_away": 1.82,
+   "likely_score": "0-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 5.6,
+     "corners_against": 3.0,
+     "shots_on_target_for": 3.8,
+     "shots_on_target_against": 3.9,
+     "yellow_cards_for": 2.0,
+     "yellow_cards_against": 2.9
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 7.3,
+     "corners_against": 3.6,
+     "shots_on_target_for": 6.6,
+     "shots_on_target_against": 5.3,
+     "yellow_cards_for": 2.3,
+     "yellow_cards_against": 2.3
+    },
+    "liga": {
+     "partidos": 612,
+     "corners_total": 9.5,
+     "shots_on_target_total": 9.0,
+     "yellow_cards_total": 3.7
+    }
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Toulouse",
+   "away": "Angers",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.52,
+   "p_draw": 0.272,
+   "p_away": 0.208,
+   "p_over25": 0.433,
+   "p_btts": 0.455,
+   "xg_home": 1.55,
+   "xg_away": 0.86,
+   "likely_score": "1-0",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 4.6,
+     "corners_against": 5.1,
+     "shots_on_target_for": 4.6,
+     "shots_on_target_against": 4.2,
+     "yellow_cards_for": 2.4,
+     "yellow_cards_against": 2.1
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 3.5,
+     "corners_against": 6.5,
+     "shots_on_target_for": 3.1,
+     "shots_on_target_against": 6.0,
+     "yellow_cards_for": 1.8,
+     "yellow_cards_against": 1.2
+    },
+    "liga": {
+     "partidos": 612,
+     "corners_total": 9.5,
+     "shots_on_target_total": 9.0,
+     "yellow_cards_total": 3.7
+    }
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Monaco",
+   "away": "Nice",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.523,
+   "p_draw": 0.258,
+   "p_away": 0.22,
+   "p_over25": 0.528,
+   "p_btts": 0.532,
+   "xg_home": 1.76,
+   "xg_away": 1.03,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 4.3,
+     "corners_against": 4.3,
+     "shots_on_target_for": 4.4,
+     "shots_on_target_against": 4.6,
+     "yellow_cards_for": 1.7,
+     "yellow_cards_against": 1.8
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 4.7,
+     "corners_against": 5.0,
+     "shots_on_target_for": 5.0,
+     "shots_on_target_against": 5.3,
+     "yellow_cards_for": 2.5,
+     "yellow_cards_against": 1.4
+    },
+    "liga": {
+     "partidos": 612,
+     "corners_total": 9.5,
+     "shots_on_target_total": 9.0,
+     "yellow_cards_total": 3.7
+    }
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Lorient",
+   "away": "Auxerre",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.483,
+   "p_draw": 0.267,
+   "p_away": 0.25,
+   "p_over25": 0.513,
+   "p_btts": 0.536,
+   "xg_home": 1.63,
+   "xg_away": 1.1,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 4.6,
+     "corners_against": 5.3,
+     "shots_on_target_for": 3.3,
+     "shots_on_target_against": 5.0,
+     "yellow_cards_for": 1.5,
+     "yellow_cards_against": 2.0
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 3.9,
+     "corners_against": 6.0,
+     "shots_on_target_for": 3.6,
+     "shots_on_target_against": 4.8,
+     "yellow_cards_for": 2.1,
+     "yellow_cards_against": 1.4
+    },
+    "liga": {
+     "partidos": 612,
+     "corners_total": 9.5,
+     "shots_on_target_total": 9.0,
+     "yellow_cards_total": 3.7
+    }
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Brest",
+   "away": "Marseille",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.334,
+   "p_draw": 0.262,
+   "p_away": 0.404,
+   "p_over25": 0.561,
+   "p_btts": 0.588,
+   "xg_home": 1.34,
+   "xg_away": 1.59,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 2.4,
+     "corners_against": 6.3,
+     "shots_on_target_for": 4.5,
+     "shots_on_target_against": 3.9,
+     "yellow_cards_for": 1.7,
+     "yellow_cards_against": 2.2
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 4.0,
+     "corners_against": 5.5,
+     "shots_on_target_for": 4.5,
+     "shots_on_target_against": 6.0,
+     "yellow_cards_for": 1.4,
+     "yellow_cards_against": 2.2
+    },
+    "liga": {
+     "partidos": 612,
+     "corners_total": 9.5,
+     "shots_on_target_total": 9.0,
+     "yellow_cards_total": 3.7
+    }
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "home": "Lens",
+   "away": "Paris SG",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.239,
+   "p_draw": 0.239,
+   "p_away": 0.522,
+   "p_over25": 0.563,
+   "p_btts": 0.556,
+   "xg_home": 1.07,
+   "xg_away": 1.87,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 5.8,
+     "corners_against": 4.4,
+     "shots_on_target_for": 5.2,
+     "shots_on_target_against": 4.4,
+     "yellow_cards_for": 1.6,
+     "yellow_cards_against": 1.4
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 6.4,
+     "corners_against": 3.5,
+     "shots_on_target_for": 7.9,
+     "shots_on_target_against": 3.7,
+     "yellow_cards_for": 1.0,
+     "yellow_cards_against": 1.6
+    },
+    "liga": {
+     "partidos": 612,
+     "corners_total": 9.5,
+     "shots_on_target_total": 9.0,
+     "yellow_cards_total": 3.7
+    }
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "home": "Paris FC",
+   "away": "Le Havre",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.637,
+   "p_draw": 0.223,
+   "p_away": 0.14,
+   "p_over25": 0.555,
+   "p_btts": 0.48,
+   "xg_home": 2.12,
+   "xg_away": 0.79,
+   "likely_score": "2-0",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 4.9,
+     "corners_against": 3.1,
+     "shots_on_target_for": 6.2,
+     "shots_on_target_against": 2.9,
+     "yellow_cards_for": 2.7,
+     "yellow_cards_against": 2.0
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 4.4,
+     "corners_against": 5.1,
+     "shots_on_target_for": 4.4,
+     "shots_on_target_against": 5.9,
+     "yellow_cards_for": 1.4,
+     "yellow_cards_against": 2.1
+    },
+    "liga": {
+     "partidos": 612,
+     "corners_total": 9.5,
+     "shots_on_target_total": 9.0,
+     "yellow_cards_total": 3.7
+    }
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "home": "Lille",
+   "away": "Strasbourg",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.512,
+   "p_draw": 0.268,
+   "p_away": 0.22,
+   "p_over25": 0.47,
+   "p_btts": 0.489,
+   "xg_home": 1.61,
+   "xg_away": 0.95,
+   "likely_score": "1-0",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 4.9,
+     "corners_against": 4.9,
+     "shots_on_target_for": 4.1,
+     "shots_on_target_against": 4.3,
+     "yellow_cards_for": 2.1,
+     "yellow_cards_against": 2.1
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 4.6,
+     "corners_against": 3.4,
+     "shots_on_target_for": 5.5,
+     "shots_on_target_against": 4.3,
+     "yellow_cards_for": 1.9,
+     "yellow_cards_against": 1.8
+    },
+    "liga": {
+     "partidos": 612,
+     "corners_total": 9.5,
+     "shots_on_target_total": 9.0,
+     "yellow_cards_total": 3.7
+    }
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "home": "Le Mans",
+   "away": "Lyon",
+   "city": "",
+   "neutral": false,
+   "p_home": 0.285,
+   "p_draw": 0.255,
+   "p_away": 0.46,
+   "p_over25": 0.545,
+   "p_btts": 0.563,
+   "xg_home": 1.17,
+   "xg_away": 1.69,
+   "likely_score": "1-1",
+   "trends": {
+    "n_partidos": 10,
+    "home": {
+     "partidos": 10,
+     "corners_for": 4.1,
+     "corners_against": 4.0,
+     "shots_on_target_for": 3.5,
+     "shots_on_target_against": 5.3,
+     "yellow_cards_for": 2.8,
+     "yellow_cards_against": 2.4
+    },
+    "away": {
+     "partidos": 10,
+     "corners_for": 4.4,
+     "corners_against": 5.4,
+     "shots_on_target_for": 4.9,
+     "shots_on_target_against": 5.3,
+     "yellow_cards_for": 1.4,
+     "yellow_cards_against": 1.4
+    },
+    "liga": {
+     "partidos": 612,
+     "corners_total": 9.5,
+     "shots_on_target_total": 9.0,
+     "yellow_cards_total": 3.7
+    }
+   }
+  }
+ ],
  "champion_probs": null,
  "history": {
   "matches": [

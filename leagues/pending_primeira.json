@@ -20,5 +20,49 @@
   "likely_score": "1-1",
   "xg_home": 1.47,
   "xg_away": 1.06
+ },
+ {
+  "date": "2027-01-02",
+  "home": "Sp Lisbon",
+  "away": "Santa Clara",
+  "p_home": 0.768,
+  "p_draw": 0.161,
+  "p_away": 0.072,
+  "likely_score": "2-0",
+  "xg_home": 2.23,
+  "xg_away": 0.65
+ },
+ {
+  "date": "2027-01-03",
+  "home": "Guimaraes",
+  "away": "Rio Ave",
+  "p_home": 0.496,
+  "p_draw": 0.287,
+  "p_away": 0.217,
+  "likely_score": "1-0",
+  "xg_home": 1.51,
+  "xg_away": 0.94
+ },
+ {
+  "date": "2027-01-03",
+  "home": "Moreirense",
+  "away": "Academico Viseu",
+  "p_home": 0.4,
+  "p_draw": 0.315,
+  "p_away": 0.285,
+  "likely_score": "1-1",
+  "xg_home": 1.26,
+  "xg_away": 1.04
+ },
+ {
+  "date": "2027-01-04",
+  "home": "Estoril",
+  "away": "Maritimo",
+  "p_home": 0.467,
+  "p_draw": 0.285,
+  "p_away": 0.248,
+  "likely_score": "1-1",
+  "xg_home": 1.5,
+  "xg_away": 1.04
  }
 ]

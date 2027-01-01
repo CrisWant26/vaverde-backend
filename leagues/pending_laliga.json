@@ -9,5 +9,115 @@
   "likely_score": "1-1",
   "xg_home": 1.18,
   "xg_away": 1.28
+ },
+ {
+  "date": "2027-01-02",
+  "home": "Espanol",
+  "away": "Barcelona",
+  "p_home": 0.124,
+  "p_draw": 0.18,
+  "p_away": 0.696,
+  "likely_score": "0-2",
+  "xg_home": 0.86,
+  "xg_away": 2.34
+ },
+ {
+  "date": "2027-01-02",
+  "home": "Sociedad",
+  "away": "Osasuna",
+  "p_home": 0.559,
+  "p_draw": 0.259,
+  "p_away": 0.183,
+  "likely_score": "1-0",
+  "xg_home": 1.74,
+  "xg_away": 0.9
+ },
+ {
+  "date": "2027-01-02",
+  "home": "Levante",
+  "away": "Valencia",
+  "p_home": 0.334,
+  "p_draw": 0.3,
+  "p_away": 0.366,
+  "likely_score": "1-1",
+  "xg_home": 1.32,
+  "xg_away": 1.36
+ },
+ {
+  "date": "2027-01-02",
+  "home": "Vallecano",
+  "away": "Ath Madrid",
+  "p_home": 0.199,
+  "p_draw": 0.261,
+  "p_away": 0.541,
+  "likely_score": "0-1",
+  "xg_home": 0.82,
+  "xg_away": 1.67
+ },
+ {
+  "date": "2027-01-03",
+  "home": "Celta",
+  "away": "La Coruna",
+  "p_home": 0.549,
+  "p_draw": 0.256,
+  "p_away": 0.195,
+  "likely_score": "1-1",
+  "xg_home": 1.86,
+  "xg_away": 1.0
+ },
+ {
+  "date": "2027-01-03",
+  "home": "Santander",
+  "away": "Ath Bilbao",
+  "p_home": 0.335,
+  "p_draw": 0.318,
+  "p_away": 0.346,
+  "likely_score": "1-1",
+  "xg_home": 1.07,
+  "xg_away": 1.17
+ },
+ {
+  "date": "2027-01-03",
+  "home": "Malaga",
+  "away": "Elche",
+  "p_home": 0.431,
+  "p_draw": 0.318,
+  "p_away": 0.252,
+  "likely_score": "1-0",
+  "xg_home": 1.19,
+  "xg_away": 0.92
+ },
+ {
+  "date": "2027-01-03",
+  "home": "Real Madrid",
+  "away": "Getafe",
+  "p_home": 0.817,
+  "p_draw": 0.125,
+  "p_away": 0.057,
+  "likely_score": "2-0",
+  "xg_home": 2.42,
+  "xg_away": 0.57
+ },
+ {
+  "date": "2027-01-03",
+  "home": "Villarreal",
+  "away": "Sevilla",
+  "p_home": 0.498,
+  "p_draw": 0.273,
+  "p_away": 0.229,
+  "likely_score": "1-1",
+  "xg_home": 1.75,
+  "xg_away": 1.09
+ },
+ {
+  "date": "2027-01-04",
+  "home": "Betis",
+  "away": "Alaves",
+  "p_home": 0.51,
+  "p_draw": 0.281,
+  "p_away": 0.209,
+  "likely_score": "1-0",
+  "xg_home": 1.56,
+  "xg_away": 0.93
  }
 ]

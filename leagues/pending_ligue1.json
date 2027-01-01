@@ -1,1 +1,101 @@
-[]
+[
+ {
+  "date": "2027-01-02",
+  "home": "Troyes",
+  "away": "Rennes",
+  "p_home": 0.217,
+  "p_draw": 0.238,
+  "p_away": 0.545,
+  "likely_score": "0-1",
+  "xg_home": 0.92,
+  "xg_away": 1.82
+ },
+ {
+  "date": "2027-01-02",
+  "home": "Toulouse",
+  "away": "Angers",
+  "p_home": 0.52,
+  "p_draw": 0.272,
+  "p_away": 0.208,
+  "likely_score": "1-0",
+  "xg_home": 1.55,
+  "xg_away": 0.86
+ },
+ {
+  "date": "2027-01-02",
+  "home": "Monaco",
+  "away": "Nice",
+  "p_home": 0.523,
+  "p_draw": 0.258,
+  "p_away": 0.22,
+  "likely_score": "1-1",
+  "xg_home": 1.76,
+  "xg_away": 1.03
+ },
+ {
+  "date": "2027-01-02",
+  "home": "Lorient",
+  "away": "Auxerre",
+  "p_home": 0.483,
+  "p_draw": 0.267,
+  "p_away": 0.25,
+  "likely_score": "1-1",
+  "xg_home": 1.63,
+  "xg_away": 1.1
+ },
+ {
+  "date": "2027-01-02",
+  "home": "Brest",
+  "away": "Marseille",
+  "p_home": 0.334,
+  "p_draw": 0.262,
+  "p_away": 0.404,
+  "likely_score": "1-1",
+  "xg_home": 1.34,
+  "xg_away": 1.59
+ },
+ {
+  "date": "2027-01-03",
+  "home": "Lens",
+  "away": "Paris SG",
+  "p_home": 0.239,
+  "p_draw": 0.239,
+  "p_away": 0.522,
+  "likely_score": "1-1",
+  "xg_home": 1.07,
+  "xg_away": 1.87
+ },
+ {
+  "date": "2027-01-03",
+  "home": "Paris FC",
+  "away": "Le Havre",
+  "p_home": 0.637,
+  "p_draw": 0.223,
+  "p_away": 0.14,
+  "likely_score": "2-0",
+  "xg_home": 2.12,
+  "xg_away": 0.79
+ },
+ {
+  "date": "2027-01-03",
+  "home": "Lille",
+  "away": "Strasbourg",
+  "p_home": 0.512,
+  "p_draw": 0.268,
+  "p_away": 0.22,
+  "likely_score": "1-0",
+  "xg_home": 1.61,
+  "xg_away": 0.95
+ },
+ {
+  "date": "2027-01-03",
+  "home": "Le Mans",
+  "away": "Lyon",
+  "p_home": 0.285,
+  "p_draw": 0.255,
+  "p_away": 0.46,
+  "likely_score": "1-1",
+  "xg_home": 1.17,
+  "xg_away": 1.69
+ }
+]

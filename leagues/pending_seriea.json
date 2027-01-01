@@ -9,5 +9,115 @@
   "likely_score": "2-0",
   "xg_home": 2.07,
   "xg_away": 0.66
+ },
+ {
+  "date": "2027-01-02",
+  "home": "Monza",
+  "away": "Milan",
+  "p_home": 0.215,
+  "p_draw": 0.258,
+  "p_away": 0.527,
+  "likely_score": "0-1",
+  "xg_home": 0.93,
+  "xg_away": 1.73
+ },
+ {
+  "date": "2027-01-02",
+  "home": "Roma",
+  "away": "Frosinone",
+  "p_home": 0.694,
+  "p_draw": 0.195,
+  "p_away": 0.111,
+  "likely_score": "2-0",
+  "xg_home": 2.45,
+  "xg_away": 0.85
+ },
+ {
+  "date": "2027-01-02",
+  "home": "Torino",
+  "away": "Venezia",
+  "p_home": 0.569,
+  "p_draw": 0.274,
+  "p_away": 0.157,
+  "likely_score": "1-0",
+  "xg_home": 1.67,
+  "xg_away": 0.77
+ },
+ {
+  "date": "2027-01-02",
+  "home": "Fiorentina",
+  "away": "Lazio",
+  "p_home": 0.273,
+  "p_draw": 0.268,
+  "p_away": 0.459,
+  "likely_score": "1-1",
+  "xg_home": 1.21,
+  "xg_away": 1.69
+ },
+ {
+  "date": "2027-01-02",
+  "home": "Cagliari",
+  "away": "Genoa",
+  "p_home": 0.38,
+  "p_draw": 0.314,
+  "p_away": 0.306,
+  "likely_score": "1-1",
+  "xg_home": 1.23,
+  "xg_away": 1.15
+ },
+ {
+  "date": "2027-01-03",
+  "home": "Bologna",
+  "away": "Juventus",
+  "p_home": 0.271,
+  "p_draw": 0.304,
+  "p_away": 0.425,
+  "likely_score": "0-1",
+  "xg_home": 0.93,
+  "xg_away": 1.38
+ },
+ {
+  "date": "2027-01-03",
+  "home": "Parma",
+  "away": "Napoli",
+  "p_home": 0.191,
+  "p_draw": 0.237,
+  "p_away": 0.572,
+  "likely_score": "0-1",
+  "xg_home": 0.94,
+  "xg_away": 1.9
+ },
+ {
+  "date": "2027-01-03",
+  "home": "Udinese",
+  "away": "Atalanta",
+  "p_home": 0.265,
+  "p_draw": 0.273,
+  "p_away": 0.462,
+  "likely_score": "1-1",
+  "xg_home": 1.12,
+  "xg_away": 1.64
+ },
+ {
+  "date": "2027-01-03",
+  "home": "Como",
+  "away": "Lecce",
+  "p_home": 0.716,
+  "p_draw": 0.201,
+  "p_away": 0.083,
+  "likely_score": "2-0",
+  "xg_home": 2.14,
+  "xg_away": 0.57
+ },
+ {
+  "date": "2027-01-03",
+  "home": "Inter",
+  "away": "Sassuolo",
+  "p_home": 0.749,
+  "p_draw": 0.165,
+  "p_away": 0.086,
+  "likely_score": "2-0",
+  "xg_home": 2.75,
+  "xg_away": 0.8
  }
 ]
